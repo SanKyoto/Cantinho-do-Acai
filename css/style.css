@@ -255,6 +255,27 @@ botao-pequeno:hover {
     color: var(--roxo-escuro);
     margin: 15px 0;
 }
+.banner-contato {
+    background: var(--roxo);
+    color: var(--branco);
+    padding: 75px 0;
+}
+.container {
+    width: 90%;
+    max-width: 1040px;
+    margin:auto;
+}
+.banner-contato h1 {
+    font-size: 38px;
+    line-height: 1.1;
+}
+.banner-contato h1 span {
+    color: var(--amarelo)
+}
+.banner-contato p {
+    font-size: 14px;
+    max-width: 450px;
+}
 @media (max-width: 900px) {
     .container_do_main {
         flex-direction: column;
