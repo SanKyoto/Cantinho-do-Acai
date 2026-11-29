@@ -546,7 +546,57 @@ th, td {
 th:last-child, td:last-child {
     width: 100%;
 }
+.cremesadionais{
+    margin: 20px;
+    padding: 20px ;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    
 
+}
+.cremesadionais {
+    display: flex;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.cremesadionais h2{
+    background-color: #4b0755;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline-block;
+}
+.opcao{
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 12px;
+    background-color: #f1eaf5;
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    box-sizing: border-box;
+}
+.opcao input{
+    accent-color: #4b0755;
+}
+    
+
+.cremesadicionais h2{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.opcoes {
+    background-color: #f1eaf5;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-radius: 15px;
+    margin: 15px 0;
+    border: 1px solid #ddd;
+}
 
 .faq-contato {
     background-color: var(--branco);
