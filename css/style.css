@@ -588,7 +588,7 @@ th:last-child, td:last-child {
     margin-bottom: 30px;
 }
 .opcoes {
-    background-color: #f1eaf5;
+    background-color: white;
     padding: 20px;
     display: flex;
     flex-wrap: wrap;
@@ -598,6 +598,10 @@ th:last-child, td:last-child {
     border: 1px solid #ddd;
 }
 
+a {
+    text-decoration: none;
+    color: var(--roxo);
+}
 .faq-contato {
     background-color: var(--branco);
     border-radius: 4px;
