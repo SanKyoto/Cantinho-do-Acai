@@ -79,10 +79,36 @@ body {
 }
 .botao-pequeno:hover {
     background-color: var(--roxo-escuro);
-}botao-pequeno:hover {
+}
+botao-pequeno:hover {
     background: var(--amarelo);
     transform: scale(1.05);
 }
 .botao-pequeno span {
     font-size: 18px;
+}
+.main {
+    position: relative;
+    background-color: var(--roxo);
+    color: var(--branco);
+    padding: 80px 30px 120px;
+    overflow: hidden;
+}
+.fundo {
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    width: 100%;
+    height: 100%;
+    background-color: var(--roxo);
+}
+.container_do_main {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 50px;
 }
