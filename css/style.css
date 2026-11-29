@@ -17,7 +17,7 @@
 body {
     font-family: Arial, sans-serif;
     background-color: var(--creme);
-    color: var(--texto);
+    color: var(--roxo);
 }
 .header {
     background-color: var(--branco);
@@ -39,16 +39,16 @@ body {
     gap: 10px;
     text-decoration: none;
 }
-.logo-simbolo img {
+.logo_simbolo img {
     width: 110px;
     height: auto;
 }
-.logo-texto {
+.logo_texto {
     font-size: 20px;
     font-weight: bold;
-    color: var(--texto);
+    color: var(--roxo);
 }
-.logo-texto strong {
+.logo_texto strong {
     color: var(--roxo);
 }
 .menu {
@@ -68,7 +68,7 @@ body {
 .menu a:hover {
     color: var(--roxo-claro);
 }
-.botao-pequeno {
+.botao_pequeno {
     background-color: var(--roxo);
     color: var(--branco);
     padding: 12px 22px;
@@ -77,14 +77,14 @@ body {
     font-weight: bold;
     transition: 0.3s;
 }
-.botao-pequeno:hover {
+.botao_pequeno:hover {
     background-color: var(--roxo-escuro);
 }
-botao-pequeno:hover {
+botao_pequeno:hover {
     background: var(--amarelo);
     transform: scale(1.05);
 }
-.botao-pequeno span {
+.botao_pequeno span {
     font-size: 18px;
 }
 .main {
@@ -141,7 +141,7 @@ botao-pequeno:hover {
     max-width: 500px;
     margin-bottom: 25px;
 }
-.main-botoes {
+.main_botoes {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -228,21 +228,21 @@ botao-pequeno:hover {
     background-color: var(--creme);
     padding: 70px 30px;
 }
-.sobre-conteudo {
+.sobre_conteudo {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 30px;
 }
-.sobre-imagem {
+.sobre_imagem {
     width: 45%;
 }
-.sobre-imagem img {
+.sobre_imagem img {
     width: 100%;
     border-radius: 20px;
 }
-.sobre-texto {
+.sobre_texto {
     width: 45%;
 }
 .subtitulo {
@@ -250,7 +250,7 @@ botao-pequeno:hover {
     font-size: 14px;
     font-weight: bold;
 }
-.sobre-texto h2 {
+.sobre_texto h2 {
     font-size: 36px;
     color: var(--roxo-escuro);
     margin: 15px 0;
@@ -284,7 +284,7 @@ botao-pequeno:hover {
     .texto_do_main p {
         margin: 0 auto 25px;
     }
-    .main-botoes {
+    .main_botoes {
         justify-content: center;
     }
     .destaques_do_main {
@@ -305,7 +305,7 @@ botao-pequeno:hover {
     .texto_do_main p {
         font-size: 16px;
     }
-    .main-botoes {
+    .main_botoes {
         flex-direction: column;
     }
     .imagem_de_acai img {
