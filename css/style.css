@@ -451,6 +451,23 @@ botao_pequeno:hover {
     font-size: 8px;
     margin: 0;
 }
+
+.re {
+    color: #40116f;
+    text-align: left;
+}
+.apr {
+    color: #f8c84b;
+}
+.p {
+    color: #716b75;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+
+
+
 .faq-contato {
     background-color: var(--branco);
     border-radius: 4px;
@@ -498,6 +515,8 @@ botao_pequeno:hover {
         max-width: 400px;
     }
 }
+
+
 @media (max-width: 600px) {
     .main {
         padding: 40px 20px;
