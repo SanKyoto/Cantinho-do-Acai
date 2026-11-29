@@ -186,3 +186,16 @@ botao-pequeno:hover {
     font-size: 14px;
     color: var(--lilas);
 }
+.imagem_de_acai {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imagem_de_acai img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 30px;
+    border: 5px solid var(--lilas);
+}
