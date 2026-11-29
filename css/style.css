@@ -167,3 +167,22 @@ botao-pequeno:hover {
 .botao2:hover {
     color: var(--amarelo);
 }
+.destaques_do_main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 35px;
+}
+.destaques_do_main div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.destaques_do_main strong {
+    font-size: 25px;
+    color: var(--amarelo);
+}
+.destaques_do_main span {
+    font-size: 14px;
+    color: var(--lilas);
+}
