@@ -250,6 +250,11 @@ botao-pequeno:hover {
     font-size: 14px;
     font-weight: bold;
 }
+.sobre-texto h2 {
+    font-size: 36px;
+    color: var(--roxo-escuro);
+    margin: 15px 0;
+}
 @media (max-width: 900px) {
     .container_do_main {
         flex-direction: column;
