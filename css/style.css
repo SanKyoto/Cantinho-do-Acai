@@ -126,3 +126,11 @@ botao-pequeno:hover {
     border-radius: 20px;
     font-size: 14px;
 }
+.texto_do_main h1 {
+    font-size: 60px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.texto_do_main h1 span {
+    color: var(--amarelo);
+}
