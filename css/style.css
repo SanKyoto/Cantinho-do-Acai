@@ -457,6 +457,28 @@ botao_pequeno:hover {
     margin-top: 23px;
     color: var(--roxo);
 }
+.faq-contato summary {
+    padding: 10px;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+.faq-contato summary::-webkit-details-marker {
+    display: none;
+}
+.faq-contato summary span {
+    font-size: 10px;
+}
+.faq-contato p {
+    padding: 0 10px 10px;
+    font-size: 10px;
+    line-height: 1.5;
+    color: var(--cinza);
+}
+
 @media (max-width: 900px) {
     .container_do_main {
         flex-direction: column;
