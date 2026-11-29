@@ -301,6 +301,16 @@ botao_pequeno:hover {
     font-size: 32px;
     margin-top: 10px;
 }
+.rodape {
+    background-color: var(--roxo-escuro);
+    color: var(--branco);
+    padding: 50px 30px 20px;
+}
+.rodape_conteudo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
 .banner-contato {
     background: var(--roxo);
     color: var(--branco);
