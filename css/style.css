@@ -450,7 +450,12 @@ botao_pequeno:hover {
     color: var(--cinza);
     font-size: 8px;
     margin: 0;
-
+}
+.faq-contato {
+    background-color: var(--branco);
+    border-radius: 4px;
+    margin-top: 23px;
+    color: var(--roxo);
 }
 @media (max-width: 900px) {
     .container_do_main {
