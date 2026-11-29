@@ -422,6 +422,24 @@ botao_pequeno:hover {
     letter-spacing: -0.5px;
     margin: 0 0 12px;
 }
+.contato-detalhe {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 17px 0;
+}
+.icone-contato {
+    width: 25px;
+    height: 25px;
+    min-width: 25px;
+    background: var(--branco);
+    color: var(--roxo);
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
 @media (max-width: 900px) {
     .container_do_main {
         flex-direction: column;
