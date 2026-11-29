@@ -141,3 +141,20 @@ botao-pequeno:hover {
     max-width: 500px;
     margin-bottom: 25px;
 }
+.main-botoes {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.botao {
+    background-color: var(--amarelo);
+    color: var(--roxo-escuro);
+    padding: 15px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.botao:hover {
+    background-color: var(--creme);
+}
