@@ -343,6 +343,20 @@ botao_pequeno:hover {
 .instagram:hover {
     color: var(--branco);
 }
+.final_do_rodape {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-top: 1px solid var(--roxo-claro);
+    padding-top: 20px;
+    margin-top: 40px;
+    font-size: 12px;
+}
+.final_do_rodape a {
+    color: var(--branco);
+    text-decoration: none;
+}
 .banner-contato {
     width: 100%;
     min-height: 191px;
