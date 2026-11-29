@@ -465,8 +465,24 @@ botao_pequeno:hover {
     margin-bottom: 30px;
 }
 
+.categorias{
+    display:flex;
+    gap: 12px;
+    padding: 10px;
+}
 
-
+.categorias button{
+    background-color: #f1eaf5;
+    color: #401568;
+    padding: 12px 21px;
+    border-radius: 25px;
+    cursor: pointer;
+    border: 2px solid #401568;
+}
+.categorias button:hover{
+    background-color: #401568;
+    color: white;
+}
 
 .faq-contato {
     background-color: var(--branco);
