@@ -311,6 +311,15 @@ botao_pequeno:hover {
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
 }
+.rodape_logo img {
+    width: 130px;
+    margin-bottom: 15px;
+}
+.rodape p {
+    color: var(--lilas);
+    font-size: 14px;
+    line-height: 1.6;
+}
 .banner-contato {
     width: 100%;
     min-height: 191px;
