@@ -14,72 +14,72 @@
     padding: 0;
     box-sizing: border-box;
 }
-.header {
-    background-color: var(--roxo);
-    width: 100%;
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--creme);
+    color: var(--texto);
 }
-.barra-navegacao {
-    max-width: 1160px;
-    margin: auto;
-    padding: 20px 0;
+.header {
+    background-color: var(--branco);
+    padding: 15px 30px;
+    border-bottom: 2px solid var(--lilas);
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 .logo {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
     text-decoration: none;
-    color: var(--branco);
 }
-.simbolo img {
-    width: 150px;
+.logo-simbolo img {
+    width: 110px;
+    height: auto;
 }
-.simbolo img:hover {
-    transform: scale(1.10);
+.logo-texto {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--texto);
 }
-.texto {
-    font-size: 22px;
-    line-height: 1.1;
-}
-.texto strong {
-    display: block;
-    font-size: 24px;
-}
-.texto:hover {
-    transform: scale(1.10);
+.logo-texto strong {
+    color: var(--roxo);
 }
 .menu {
     display: flex;
-    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
 }
 .menu a {
     text-decoration: none;
-    color: var(--branco);
-    font-size: 18px;
+    color: var(--texto);
+    font-size: 16px;
     font-weight: bold;
-    text-transform: uppercase;
     transition: 0.3s;
 }
 .menu a:hover {
-    transform: scale(1.10);
+    color: var(--roxo-claro);
 }
 .botao-pequeno {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    padding: 15px 20px;
-    background: var(--branco);
-    color: var(--roxo);
-    border-radius: 5px;
-    font-size: 22px;
-    font-weight: bold;
+    background-color: var(--roxo);
+    color: var(--branco);
+    padding: 12px 22px;
+    border-radius: 8px;
     text-decoration: none;
+    font-weight: bold;
     transition: 0.3s;
-    text-transform: uppercase;
 }
 .botao-pequeno:hover {
+    background-color: var(--roxo-escuro);
+}botao-pequeno:hover {
     background: var(--amarelo);
     transform: scale(1.05);
 }
