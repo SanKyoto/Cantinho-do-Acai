@@ -452,6 +452,21 @@ botao_pequeno:hover {
     margin: 0;
 
 }
+.re {
+    color: #40116f;
+    text-align: left;
+}
+.apr {
+    color: #f8c84b;
+}
+.p {
+    color: #716b75;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+
+
 @media (max-width: 900px) {
     .container_do_main {
         flex-direction: column;
@@ -471,6 +486,8 @@ botao_pequeno:hover {
         max-width: 400px;
     }
 }
+
+
 @media (max-width: 600px) {
     .main {
         padding: 40px 20px;
