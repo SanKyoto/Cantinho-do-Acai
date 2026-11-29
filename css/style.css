@@ -514,6 +514,10 @@ botao_pequeno:hover {
     margin-left: auto;
     display: block;
 }
+.produto button:hover{
+    background-color: #401568;
+    color: #f8c84b;
+}
 
 .faq-contato {
     background-color: var(--branco);
