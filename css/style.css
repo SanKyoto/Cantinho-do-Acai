@@ -483,6 +483,37 @@ botao_pequeno:hover {
     background-color: #401568;
     color: white;
 }
+.cardapio {
+    display: flex;
+    gap : 20px;
+}
+.produto {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 33%;
+}
+.produto h3{
+    color: black;
+    margin-bottom: 10px;
+}
+.produto p{
+    color: #716b75;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+.produto strong{
+    color: #401568;
+}
+.produto button{
+    color:#25083f;
+    background-color: #f8c84b;
+    border: 2px solid #401568;
+    border-radius: 8px;
+    padding: 5px 10px;
+    margin-left: auto;
+    display: block;
+}
 
 .faq-contato {
     background-color: var(--branco);
