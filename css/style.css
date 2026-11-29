@@ -518,7 +518,9 @@ botao_pequeno:hover {
     background-color: #401568;
     color: #f8c84b;
 }
-
+hr{
+    margin-bottom: 20px;
+}
 .faq-contato {
     background-color: var(--branco);
     border-radius: 4px;
