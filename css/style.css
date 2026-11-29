@@ -255,6 +255,23 @@ botao_pequeno:hover {
     color: var(--roxo-escuro);
     margin: 15px 0;
 }
+.botao3 {
+    display: flex;
+    justify-content: center;
+    width: 220px;
+    max-width: 100%;
+    padding: 12px;
+    border: 2px solid var(--roxo);
+    border-radius: 8px;
+    color: var(--roxo);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao3:hover {
+    background-color: var(--roxo);
+    color: var(--branco);
+}
 .banner-contato {
     background: var(--roxo);
     color: var(--branco);
