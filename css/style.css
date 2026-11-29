@@ -235,6 +235,13 @@ botao-pequeno:hover {
     flex-wrap: wrap;
     gap: 30px;
 }
+.sobre-imagem {
+    width: 45%;
+}
+.sobre-imagem img {
+    width: 100%;
+    border-radius: 20px;
+}
 @media (max-width: 900px) {
     .container_do_main {
         flex-direction: column;
