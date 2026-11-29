@@ -312,25 +312,39 @@ botao_pequeno:hover {
     gap: 30px;
 }
 .banner-contato {
+    width: 100%;
+    min-height: 191px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
     background: var(--roxo);
     color: var(--branco);
-    padding: 75px 0;
+    padding: 45px 20px;
 }
-.container {
-    width: 90%;
-    max-width: 1040px;
-    margin:auto;
+.container-vitor {
+    width: 100%;
+    max-width: 394px;
 }
 .banner-contato h1 {
-    font-size: 38px;
-    line-height: 1.1;
+    color: var(--branco);
+    font-size: 32px;
+    line-height: 1.05;
+    margin: 0 0 10px;
+    font-weight: 800;
+    letter-spacing: -1px;
 }
 .banner-contato h1 span {
     color: var(--amarelo)
 }
 .banner-contato p {
-    font-size: 14px;
-    max-width: 450px;
+    color: var(--branco);
+    font-size: 11px;
+    line-height: 1.5;
+    max-width: 370px;
+    margin: 0;
+
+
 }
 @media (max-width: 900px) {
     .container_do_main {
