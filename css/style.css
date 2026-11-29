@@ -335,6 +335,14 @@ botao_pequeno:hover {
 .navegacao_do_rodape a:hover {
     color: var(--amarelo);
 }
+.instagram {
+    color: var(--amarelo);
+    text-decoration: none;
+    font-size: 14px;
+}
+.instagram:hover {
+    color: var(--branco);
+}
 .banner-contato {
     width: 100%;
     min-height: 191px;
