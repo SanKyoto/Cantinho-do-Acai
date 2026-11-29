@@ -224,3 +224,46 @@ botao-pequeno:hover {
 .selo strong {
     font-size: 16px;
 }
+@media (max-width: 900px) {
+    .container_do_main {
+        flex-direction: column;
+        text-align: center;
+    }
+    .texto_do_main p {
+        margin: 0 auto 25px;
+    }
+    .main-botoes {
+        justify-content: center;
+    }
+    .destaques_do_main {
+        justify-content: center;
+    }
+    .imagem_de_acai {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+@media (max-width: 600px) {
+    .main {
+        padding: 40px 20px;
+    }
+    .texto_do_main h1 {
+        font-size: 35px;
+    }
+    .texto_do_main p {
+        font-size: 16px;
+    }
+    .main-botoes {
+        flex-direction: column;
+    }
+    .imagem_de_acai img {
+        width: 300px;
+    }
+    .selo {
+        width: 85px;
+        height: 85px;
+    }
+    .selo strong {
+        font-size: 12px;
+    }
+}
