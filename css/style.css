@@ -224,6 +224,17 @@ botao-pequeno:hover {
 .selo strong {
     font-size: 16px;
 }
+.sobre {
+    background-color: var(--creme);
+    padding: 70px 30px;
+}
+.sobre-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
 @media (max-width: 900px) {
     .container_do_main {
         flex-direction: column;
