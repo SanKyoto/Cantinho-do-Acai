@@ -440,6 +440,18 @@ botao_pequeno:hover {
     justify-content: center;
     font-size: 13px;
 }
+.contato-detalhe strong {
+    display: block;
+    color: var(--roxo);
+    font-size: 10px;
+    margin-bottom: 4px;
+}
+.contato-detalhe p {
+    color: var(--cinza);
+    font-size: 8px;
+    margin: 0;
+
+}
 @media (max-width: 900px) {
     .container_do_main {
         flex-direction: column;
