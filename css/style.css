@@ -255,6 +255,12 @@ botao_pequeno:hover {
     color: var(--roxo-escuro);
     margin: 15px 0;
 }
+.sobre_texto p {
+    color: var(--cinza);
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
 .botao3 {
     display: flex;
     justify-content: center;
