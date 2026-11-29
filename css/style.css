@@ -283,6 +283,18 @@ botao_pequeno:hover {
     flex-wrap: wrap;
     gap: 30px;
 }
+.convite_texto {
+    max-width: 650px;
+}
+.subtitulo_convite {
+    color: var(--amarelo);
+    font-size: 14px;
+    font-weight: bold;
+}
+.convite_texto h2 {
+    font-size: 32px;
+    margin-top: 10px;
+}
 .banner-contato {
     background: var(--roxo);
     color: var(--branco);
