@@ -112,3 +112,17 @@ botao-pequeno:hover {
     flex-wrap: wrap;
     gap: 50px;
 }
+.texto_do_main {
+    width: 45%;
+}
+.etiqueta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 280px;
+    background-color: var(--roxo-claro);
+    color: var(--branco);
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
