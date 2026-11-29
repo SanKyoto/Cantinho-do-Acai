@@ -134,3 +134,10 @@ botao-pequeno:hover {
 .texto_do_main h1 span {
     color: var(--amarelo);
 }
+.texto_do_main p {
+    font-size: 18px;
+    color: var(--lilas);
+    line-height: 1.6;
+    max-width: 500px;
+    margin-bottom: 25px;
+}
