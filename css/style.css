@@ -242,6 +242,14 @@ botao-pequeno:hover {
     width: 100%;
     border-radius: 20px;
 }
+.sobre-texto {
+    width: 45%;
+}
+.subtitulo {
+    color: var(--roxo);
+    font-size: 14px;
+    font-weight: bold;
+}
 @media (max-width: 900px) {
     .container_do_main {
         flex-direction: column;
