@@ -52,35 +52,29 @@ botao.addEventListener("click", () => {
 
     const telefone = "5584998444114";
 
-    const cremes = document.querySelectorAll(".creme:checked");
-    const sorvetes = document.querySelectorAll(".sorvete:checked");
-    const acompanhamentos = document.querySelectorAll(".acompanhamento:checked");
-    const coberturas = document.querySelectorAll(".cobertura:checked");
-
     let mensagem = "🍧 NOVO PEDIDO - CANTINHO DO AÇAÍ\n\n";
 
-    mensagem += "Cremes:\n";
+    const categorias = [
+        { nome: "Cremes", classe: ".creme" },
+        { nome: "Sorvetes", classe: ".sorvete" },
+        { nome: "Acompanhamentos", classe: ".acompanhamento" },
+        { nome: "Coberturas", classe: ".cobertura" }
+    ];
 
-    cremes.forEach((item) => {
-        mensagem += "- " + item.closest("label").textContent.trim() + "\n";
-    });
+    categorias.forEach((categoria) => {
 
-    mensagem += "\nSorvetes:\n";
+        const selecionados = document.querySelectorAll(
+            categoria.classe + ":checked"
+        );
 
-    sorvetes.forEach((item) => {
-        mensagem += "- " + item.closest("label").textContent.trim() + "\n";
-    });
+        mensagem += categoria.nome + ":\n";
 
-    mensagem += "\nAcompanhamentos:\n";
+        selecionados.forEach((item) => {
+            mensagem += "- " + item.parentElement.textContent.trim() + "\n";
+        });
 
-    acompanhamentos.forEach((item) => {
-        mensagem += "- " + item.closest("label").textContent.trim() + "\n";
-    });
+        mensagem += "\n";
 
-    mensagem += "\nCoberturas:\n";
-
-    coberturas.forEach((item) => {
-        mensagem += "- " + item.closest("label").textContent.trim() + "\n";
     });
 
     const link = "https://wa.me/" + telefone + "?text=" + encodeURIComponent(mensagem);
