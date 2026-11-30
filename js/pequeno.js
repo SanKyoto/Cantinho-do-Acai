@@ -56,9 +56,9 @@ botao.addEventListener("click", () => {
 
     const categorias = [
         { nome: "Cremes", classe: ".creme" },
-        { nome: "Sorvetes", classe: ".sorvete" },
-        { nome: "Acompanhamentos", classe: ".acompanhamento" },
-        { nome: "Coberturas", classe: ".cobertura" }
+        { nome: "Sorvetes", classe: ".sorvetes" },
+        { nome: "Acompanhamentos", classe: ".acompanhamentos" },
+        { nome: "Coberturas", classe: ".coberturas" }
     ];
 
     categorias.forEach((categoria) => {
