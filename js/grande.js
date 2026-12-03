@@ -34,7 +34,7 @@ const botao = document.querySelector("#enviarPedido");
 
 botao.addEventListener("click", () => {
 
-    const telefone = "5584998444114";
+    const telefone = "5584996542947";
 
     let mensagem = "🍧 NOVO PEDIDO - CANTINHO DO AÇAÍ\n\n";
 
