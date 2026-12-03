@@ -602,6 +602,20 @@ a {
     text-decoration: none;
     color: var(--roxo);
 }
+#enviarpedido{
+    border-radius: 10px;
+    border: 1px solid #401568;
+    background-color: #a39ba8;
+    padding: 10px;
+    position: sticky;
+    bottom: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: 20px;
+    width: fit-content;
+    z-index: 999;
+}
+
 .faq-contato {
     background-color: var(--branco);
     border-radius: 4px;
