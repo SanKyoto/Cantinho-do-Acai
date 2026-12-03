@@ -493,7 +493,16 @@ botao_pequeno:hover {
     border: 1px solid #ddd;
     border-radius: 10px;
     width: 33%;
+    box-sizing: border-box;
+    
+
 }
+.produto img{
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
 .produto h2{
     color: black;
     margin-bottom: 10px;
