@@ -747,7 +747,20 @@ a {
     margin: 0;
     accent-color: var(--roxo);
 }
-
+.form-botoes {
+    display: flex;
+    gap: 7px;
+    margin-top: 16px;
+}
+.form-botoes button {
+    border: none;
+    border-radius: 5px;
+    padding: 10px 11px;
+    font-size: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
 
 @media (max-width: 900px) {
     .container_do_main {
