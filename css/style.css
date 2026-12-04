@@ -734,4 +734,9 @@ a {
     border-radius: 15px;
     display: block;
 }
+.texto_historia h2 {
+    color: var(--roxo);
+    margin-bottom: 15px;
+}
+
     
