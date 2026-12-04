@@ -738,5 +738,10 @@ a {
     color: var(--roxo);
     margin-bottom: 15px;
 }
+.nosso_espaco {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: var(--creme);
+} 
 
     
