@@ -681,7 +681,7 @@ a {
 
 }
 .form-grid {
-    display: flex;
+    display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 18px 8px;
 }
