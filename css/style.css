@@ -798,4 +798,40 @@ a {
         height: 250px;
     }
 }
+.rodape {
+    background-color: var(--roxo);
+    color: white;
+    padding: 25px 3%;
+}
+
+.rodape_conteudo h3 {
+    font-size: 1rem;
+    margin-bottom: 12px;
+}
+
+.rodape_conteudo p {
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+}
+
+.rodape_final {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 12px;
+}
+
+.rodape_final p {
+    font-size: 0.75rem;
+    text-align: left;
+}
+
+@media (max-width: 768px) {
+    .rodape {
+        padding: 25px 5%;
+    }
+
+    .rodape_conteudo p {
+        line-height: 1.6;
+    }
+}
+
 
