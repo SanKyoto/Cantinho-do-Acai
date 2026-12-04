@@ -656,7 +656,7 @@ a {
     width: 100%;
     box-sizing: border-box;
     background-color: var(--branco);
-    border: 1px solid var(--creme);
+    border: 1px solid var(--branco);
     border-radius: 10px;
     padding: 18px 15px;
     box-shadow: 0 5px 20px var(--texto);
