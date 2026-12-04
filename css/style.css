@@ -652,6 +652,20 @@ a {
     line-height: 1.5;
     color: var(--cinza);
 }
+.contato-card {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--branco);
+    border: 1px solid var(--creme);
+    border-radius: 10px;
+    padding: 18px 15px;
+    box-shadow: 0 5px 20px var(--texto);
+}
+.contato-card h3 {
+    color: var(--texto);
+    font-size: 14px;
+    margin: 0 0 5px;
+}
 
 @media (max-width: 900px) {
     .container_do_main {
