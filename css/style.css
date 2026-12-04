@@ -667,6 +667,19 @@ a {
     font-size: 14px;
     margin: 0 0 5px;
 }
+.contato-texto-card {
+    color: var(--cinza-claro);
+    font-size: 8px;
+    margin: 0 0 17px;
+}
+.form-contato h4 {
+    color: var(--roxo);
+    font-size: 9px;
+    margin: 15px 0 10px;
+    padding-top: 8px;
+    border-bottom: 1px solid var(--branco);
+
+}
 
 
 @media (max-width: 900px) {
