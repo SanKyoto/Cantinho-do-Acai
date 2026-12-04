@@ -685,20 +685,20 @@ a {
     grid-template-columns: 1fr 1fr;
     gap: 18px 8px;
 }
-.campo {
+.campo-contato {
     display: flex;
     flex-direction: column;
     min-width: 0;
 }
-.campo label {
+.campo-contato label {
     color: var(--texto);
     font-size: 8px;
     font-weight: bold;
     margin-bottom: 5px;
 }
-.campo input, 
-.campo select,
-.campo textarea {
+.campo-contato input, 
+.campo-contato select,
+.campo-contato textarea {
     width: 100%;
     box-sizing: border-box;
     border: 1px solid var(--branco);
@@ -710,13 +710,13 @@ a {
     outline: none;
     transition: border-color 0.2s;
 }
-.campo input, .campo select {
+.campo-contato input, .campo-contato select {
     height: 25px;
 }
-.campo input:focus, .campo select:focus, .campo textarea:focus {
+.campo-contato input:focus, .campo-contato select:focus, .campo-contato textarea:focus {
     border-color: var(--roxo-claro);
 }
-.campo input::placeholder, .campo textarea::placeholder {
+.campo-contato input::placeholder, .campo-contato textarea::placeholder {
     height: 70px;
     resize: vertical;
 }
