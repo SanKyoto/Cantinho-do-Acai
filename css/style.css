@@ -775,6 +775,25 @@ a {
 .btn-limpar:hover {
     background-color: var(--creme);
 }
+@media (max-widht: 650px) {
+    .banner-contato {
+        min-height: 180px;
+    }
+    .container-vitor {
+        max-width: 100%;
+    }
+    .contato-layout {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        gap:30px;
+    }
+    .contato-info h2 {
+        font-size: 30px;
+    }
+    .contato-card {
+        width: 100%;
+    }
+}
 
 @media (max-width: 900px) {
     .container_do_main {
