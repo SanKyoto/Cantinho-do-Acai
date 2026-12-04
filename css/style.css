@@ -713,6 +713,17 @@ a {
 .campo input, .campo select {
     height: 25px;
 }
+.campo input:focus, .campo select:focus, .campo textarea:focus {
+    border-color: var(--roxo-claro);
+}
+.campo input::placeholder, .campo textarea::placeholder {
+    height: 70px;
+    resize: vertical;
+}
+.campo-mensagem-contato textarea {
+    height: 75px;
+    resize: vertical;
+}
 
 
 
