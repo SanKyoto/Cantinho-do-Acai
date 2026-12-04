@@ -794,6 +794,14 @@ a {
         width: 100%;
     }
 }
+@media (max-width: 360px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .form-botoes {
+        flex-wrap: wrap;
+    }
+}
 
 @media (max-width: 900px) {
     .container_do_main {
