@@ -786,5 +786,14 @@ a {
     color: var(--roxo);
     margin-bottom: 8px;
 }
+@media (max-width: 768px) {
+    .historia {
+        flex-direction: column;
+    }
 
+    .galeria,
+    .diferenciais {
+        grid-template-columns: 1fr;
+    }
+}
 
