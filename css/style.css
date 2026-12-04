@@ -8,6 +8,7 @@
   --texto: #28212d;
   --cinza: #716b75;
   --branco: #ffffff;
+  --cinza-claro: #999999;
 }
 * {
     margin: 0;
@@ -666,6 +667,7 @@ a {
     font-size: 14px;
     margin: 0 0 5px;
 }
+
 
 @media (max-width: 900px) {
     .container_do_main {
