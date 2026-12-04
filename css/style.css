@@ -696,6 +696,16 @@ a {
     font-weight: bold;
     margin-bottom: 5px;
 }
+.campo input, 
+.campo select,
+.campo textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid var(--branco);
+    border-radius: 5px;
+    padding: 8px 7px;
+    
+}
 
 
 
