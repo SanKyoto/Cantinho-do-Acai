@@ -743,5 +743,8 @@ a {
     text-align: center;
     background-color: var(--creme);
 } 
-
+.nosso_espaco h2 {
+    color: var(--roxo);
+    margin-bottom: 10px;
+}
     
