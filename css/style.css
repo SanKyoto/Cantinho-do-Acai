@@ -761,6 +761,20 @@ a {
     cursor: pointer;
     transition: 0.2s;
 }
+.btn-enviar{
+    background-color: var(--amarelo);
+    color: var(--roxo-escuro);
+}
+.btn-enviar:hover {
+    background-color: var(--amarelo);
+}
+.btn-limpar {
+    background-color: var(--creme);
+    color: var(--roxo-escuro);
+}
+.btn-limpar:hover {
+    background-color: var(--creme);
+}
 
 @media (max-width: 900px) {
     .container_do_main {
