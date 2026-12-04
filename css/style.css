@@ -697,4 +697,8 @@ a {
     .selo strong {
         font-size: 12px;
     }
+    .quem_somos {
+    padding: 60px 8%;
+    background-color: var(--creme);
+    }
 }
