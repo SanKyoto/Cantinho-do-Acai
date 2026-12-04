@@ -685,6 +685,17 @@ a {
     grid-template-columns: 1fr 1fr;
     gap: 18px 8px;
 }
+.campo {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+.campo label {
+    color: var(--texto);
+    font-size: 8px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
 
 
 
