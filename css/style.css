@@ -760,5 +760,17 @@ a {
     object-fit: cover;
     border-radius: 15px;
 }
+.card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    color: var(--roxo);
+    margin-bottom: 12px;
+}
 
 
