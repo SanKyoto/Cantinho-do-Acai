@@ -790,10 +790,12 @@ a {
     .historia {
         flex-direction: column;
     }
-
     .galeria,
     .diferenciais {
         grid-template-columns: 1fr;
+    }
+        .imagem_principal img {
+        height: 250px;
     }
 }
 
