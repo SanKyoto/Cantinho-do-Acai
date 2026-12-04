@@ -704,7 +704,14 @@ a {
     border: 1px solid var(--branco);
     border-radius: 5px;
     padding: 8px 7px;
-    
+    font-family: inherit;
+    color: var(--cinza);
+    background-color: var(--branco);
+    outline: none;
+    transition: border-color 0.2s;
+}
+.campo input, .campo select {
+    height: 25px;
 }
 
 
