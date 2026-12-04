@@ -680,6 +680,12 @@ a {
     border-bottom: 1px solid var(--branco);
 
 }
+.form-grid {
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 8px;
+}
+
 
 
 @media (max-width: 900px) {
