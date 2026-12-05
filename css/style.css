@@ -405,11 +405,11 @@ botao_pequeno:hover {
     padding: 39px 20px;
 }
 .contato-layout {
-    max-width: 530px;
+    max-width: 830px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 205px 300px;
-    gap: 30px;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 45px;
     align-items: start;
 }
 .contato-info{
