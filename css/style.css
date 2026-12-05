@@ -876,34 +876,6 @@ a {
     transform: translateY(-10px) scale(1.03);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
-@media (max-width: 768px) {
-    .historia {
-        flex-direction: column;
-    }
-    .galeria,
-    .diferenciais {
-        grid-template-columns: 1fr;
-    }
-        .imagem_principal img {
-        height: 250px;
-    }
-}
-.rodape_conteudo {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-}
-.rodape_conteudo h3 {
-    margin: 0;
-}
-.rodape_conteudo p {
-    margin: 0 0 10px;
-    text-align: left;
-}
-.rodape_final {
-    width: 100%;
-}
 .imagem_galeria {
     cursor: pointer;
     transition: transform 0.3s;
@@ -1011,6 +983,16 @@ a {
     }
     .menu.aberto {
         display: flex;
+    }
+    .historia {
+        flex-direction: column;
+    }
+    .galeria,
+    .diferenciais {
+        grid-template-columns: 1fr;
+    }
+        .imagem_principal img {
+        height: 250px;
     }
 }
 @media (max-width: 900px) {
