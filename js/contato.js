@@ -80,3 +80,16 @@ function limparErros() {
         campo.classList.remove("campo-invalido");
     });
 }
+function mostrarSucesso() {
+    let aviso = document.querySelector(".mensagem-sucesso");
+    if (!aviso) {
+        aviso=document.createElement("div:");
+        aviso.classList.add("mensagem-sucesso");
+        formulario.appendChild(aviso);
+    }
+    aviso.textContent =
+        "Validação concluída! Seus dados estão corretos. Este formulário ainda não envia mensagens.";
+    cartao.classList.remove("animar-sucesso");
+    void cartao.offsetWidht;
+    cartao.classList.add(animar-sucesso);
+}
