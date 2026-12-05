@@ -986,6 +986,14 @@ a {
     align-items: center;
     padding: 30px;
 }
-
+.modal_imagem.ativo {
+    display: flex;
+}
+.modal_imagem img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 12px;
+} 
 
 
