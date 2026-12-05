@@ -642,6 +642,33 @@ botao_pequeno:hover {
     margin-top: 15px;
     animation: aparecer 0.4s ease;
 }
+.contato-card {
+    transition: box-shadow 0.3s ease;
+}
+.contato-card.animar-sucesso {
+    animation: destacar 0.5s ease;
+}
+@keyframes destacar {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.015);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 /* Página (produtos.html) - Marcos Vinícius Dias Oliveira */
 .re {
     color: #40116f;
