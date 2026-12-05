@@ -88,7 +88,7 @@ function mostrarSucesso() {
         formulario.appendChild(aviso);
     }
     aviso.textContent =
-        "Validação concluída! Seus dados estão corretos. Este formulário ainda não envia mensagens.";
+        "Validação concluída! Seus dados estão corretos.";
     cartao.classList.remove("animar-sucesso");
     void cartao.offsetWidht;
     cartao.classList.add(animar-sucesso);
