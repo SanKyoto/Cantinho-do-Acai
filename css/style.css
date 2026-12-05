@@ -914,11 +914,16 @@ a {
     border-radius: 15px;
     text-align: left;
     box-shadow: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
 }
-
 .card h3 {
     color: var(--roxo);
     margin-bottom: 8px;
+}
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 @media (max-width: 768px) {
     .historia {
