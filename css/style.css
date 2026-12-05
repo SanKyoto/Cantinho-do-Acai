@@ -994,6 +994,16 @@ a {
     max-height: 85vh;
     object-fit: contain;
     border-radius: 12px;
-} 
-
-
+}
+.fechar_modal {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: var(--roxo);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+}
