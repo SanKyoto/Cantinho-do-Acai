@@ -2,3 +2,10 @@ const imagens = document.querySelectorAll(".imagem_galeria");
 const modal = document.getElementById("modalImagem");
 const imagemAmpliada = document.getElementById("imagemAmpliada");
 const fecharModal = document.getElementById("fecharModal");
+imagens.forEach(function(imagem) {
+    imagem.addEventListener("click", function() {
+        imagemAmpliada.src = imagem.src;
+        imagemAmpliada.alt = imagem.alt;
+        modal.classList.add("ativo");
+    });
+});
