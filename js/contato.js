@@ -24,3 +24,8 @@ botaoLimpar.addEventListener ("click", function (event) {
 cartao.classList.remove ("animar-sucesso");
     }
 });
+document.addEventListener("click", function(event) {
+    if(faq&&faq.open&&!faq.contains(event.target)) {
+        faq.open = false;
+    }
+})
