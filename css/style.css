@@ -781,57 +781,6 @@ a {
         width: 100%;
     }
 }
-@media (max-width: 360px) {
-    .form-grid {
-        grid-template-columns: 1fr;
-    }
-    .form-botoes {
-        flex-wrap: wrap;
-    }
-}
-@media (max-width: 900px) {
-    .container_do_main {
-        flex-direction: column;
-        text-align: center;
-    }
-    .texto_do_main p {
-        margin: 0 auto 25px;
-    }
-    .main_botoes {
-        justify-content: center;
-    }
-    .destaques_do_main {
-        justify-content: center;
-    }
-    .imagem_de_acai {
-        width: 100%;
-        max-width: 400px;
-    }
-}
-@media (max-width: 600px) {
-    .main {
-        padding: 40px 20px;
-    }
-    .texto_do_main h1 {
-        font-size: 35px;
-    }
-    .texto_do_main p {
-        font-size: 16px;
-    }
-    .main_botoes {
-        flex-direction: column;
-    }
-    .imagem_de_acai img {
-        width: 300px;
-    }
-    .selo {
-        width: 85px;
-        height: 85px;
-    }
-    .selo strong {
-        font-size: 12px;
-    }
-}
 .quem_somos {
     padding: 40px 0%;
     background-color: white;
@@ -915,38 +864,9 @@ a {
     text-align: left;
     box-shadow: none;
 }
-
 .card h3 {
     color: var(--roxo);
     margin-bottom: 8px;
-}
-@media (max-width: 768px) {
-    .historia {
-        flex-direction: column;
-    }
-    .galeria,
-    .diferenciais {
-        grid-template-columns: 1fr;
-    }
-        .imagem_principal img {
-        height: 250px;
-    }
-}
-.rodape_conteudo {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-}
-.rodape_conteudo h3 {
-    margin: 0;
-}
-.rodape_conteudo p {
-    margin: 0 0 10px;
-    text-align: left;
-}
-.rodape_final {
-    width: 100%;
 }
 .imagem_galeria {
     cursor: pointer;
@@ -985,4 +905,65 @@ a {
     border-radius: 8px;
     cursor: pointer;
     font-size: 18px;
+}
+@media (max-width: 360px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .form-botoes {
+        flex-wrap: wrap;
+    }
+}
+@media (max-width: 900px) {
+    .container_do_main {
+        flex-direction: column;
+        text-align: center;
+    }
+    .texto_do_main p {
+        margin: 0 auto 25px;
+    }
+    .main_botoes {
+        justify-content: center;
+    }
+    .destaques_do_main {
+        justify-content: center;
+    }
+    .imagem_de_acai {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+@media (max-width: 600px) {
+    .main {
+        padding: 40px 20px;
+    }
+    .texto_do_main h1 {
+        font-size: 35px;
+    }
+    .texto_do_main p {
+        font-size: 16px;
+    }
+    .main_botoes {
+        flex-direction: column;
+    }
+    .imagem_de_acai img {
+        width: 300px;
+    }
+    .selo {
+        width: 85px;
+        height: 85px;
+    }
+    .selo strong {
+        font-size: 12px;
+    }
+    .historia {
+        flex-direction: column;
+    }
+    .galeria,
+    .diferenciais {
+        grid-template-columns: 1fr;
+    }
+        .imagem_principal img {
+        height: 250px;
+    }
 }
