@@ -11,6 +11,7 @@
   --branco: #ffffff;
   --cinza-claro: #999999;
   --vermelho: #e53935;
+  --verde-escuro:#26733a;
 }
 /* Estilização Geral */
 * {
@@ -625,7 +626,16 @@ botao_pequeno:hover {
     background-color: var(--creme);
 }
 .campo-invalido {
-    border: 1px;
+    border: 1px solid var(--vermelho)!important;
+}
+.erro-campo {
+    color: var(--vermelho);
+    font-size: 11px;
+    margin-top: 5px;
+}
+.mensagem-sucesso {
+    background-color: var(--creme);
+    color:e;
 }
 /* Página (produtos.html) - Marcos Vinícius Dias Oliveira */
 .re {
