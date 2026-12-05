@@ -93,3 +93,22 @@ function mostrarSucesso() {
     void cartao.offsetWidht;
     cartao.classList.add(animar-sucesso);
 }
+document.querySelectorAll(".campo-contato input, .campo-contato select, .campo-contato textarea")
+.forEach(function(campo) {
+    campo.addEventListener("input", function() {
+        campo.classList.remove("campo-invalido");
+        const grupo = campo.closest(".campo-contato");
+        const erro = grupo.querySelector(".erro-campo");
+        if (erro) {
+            erro.remove();
+        }
+    });
+    campo.addEventListener("change", function() {
+        campo.classList.remove("campo-invalido");
+        const grupo = campo.closest(".campo-contato");
+        const erro = grupo.querySelector(".erro-campo");
+        if (erro) {
+            erro.remove();
+        }
+    });
+});
