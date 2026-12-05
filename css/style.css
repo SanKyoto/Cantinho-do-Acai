@@ -527,9 +527,7 @@ hr{
 #ca{
     background-color: #25083f;
     color:#ffffff;
-
 }
-
 .tamanhos table{
     background-color: white;
     color: black;
@@ -537,7 +535,6 @@ hr{
     width: 100%;
     text-align: left;
     margin-bottom: 50px;
-    
 }
 th, td {
     white-space: nowrap;
@@ -612,7 +609,6 @@ a {
     width: fit-content;
     z-index: 999;
 }
-
 .faq-contato {
     background-color: var(--branco);
     border-radius: 4px;
@@ -762,25 +758,6 @@ a {
 .btn-limpar:hover {
     background-color: var(--creme);
 }
-@media (max-widht: 650px) {
-    .banner-contato {
-        min-height: 180px;
-    }
-    .container-vitor {
-        max-width: 100%;
-    }
-    .contato-layout {
-        grid-template-columns: 1fr;
-        max-width: 400px;
-        gap:30px;
-    }
-    .contato-info h2 {
-        font-size: 30px;
-    }
-    .contato-card {
-        width: 100%;
-    }
-}
 .quem_somos {
     padding: 40px 0%;
     background-color: white;
@@ -914,25 +891,6 @@ a {
         flex-wrap: wrap;
     }
 }
-@media (max-width: 900px) {
-    .container_do_main {
-        flex-direction: column;
-        text-align: center;
-    }
-    .texto_do_main p {
-        margin: 0 auto 25px;
-    }
-    .main_botoes {
-        justify-content: center;
-    }
-    .destaques_do_main {
-        justify-content: center;
-    }
-    .imagem_de_acai {
-        width: 100%;
-        max-width: 400px;
-    }
-}
 @media (max-width: 600px) {
     .main {
         padding: 40px 20px;
@@ -963,7 +921,43 @@ a {
     .diferenciais {
         grid-template-columns: 1fr;
     }
-        .imagem_principal img {
+    .imagem_principal img {
         height: 250px;
+    }
+    .banner-contato {
+        min-height: 180px;
+    }
+    .container-vitor {
+        max-width: 100%;
+    }
+    .contato-layout {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        gap:30px;
+    }
+    .contato-info h2 {
+        font-size: 30px;
+    }
+    .contato-card {
+        width: 100%;
+    }
+}
+@media (max-width: 900px) {
+    .container_do_main {
+        flex-direction: column;
+        text-align: center;
+    }
+    .texto_do_main p {
+        margin: 0 auto 25px;
+    }
+    .main_botoes {
+        justify-content: center;
+    }
+    .destaques_do_main {
+        justify-content: center;
+    }
+    .imagem_de_acai {
+        width: 100%;
+        max-width: 400px;
     }
 }
