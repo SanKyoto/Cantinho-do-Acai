@@ -1,4 +1,4 @@
-const imagens = document.querySelectorAll(".galeria img");
+const imagens = document.querySelectorAll(".galeria img, .imagem_principal img");
 const modal = document.getElementById("modalImagem");
 const imagemAmpliada = document.getElementById("imagemAmpliada");
 const fecharModal = document.getElementById("fecharModal");
