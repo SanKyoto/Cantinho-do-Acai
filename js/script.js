@@ -17,3 +17,8 @@ modal.addEventListener("click", function(evento) {
         modal.classList.remove("ativo");
     }
 });
+document.addEventListener("keydown", function(evento) {
+    if (evento.key === "Escape") {
+        modal.classList.remove("ativo");
+    }
+});
