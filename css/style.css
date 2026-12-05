@@ -717,8 +717,12 @@ a {
     height: 70px;
     resize: vertical;
 }
+.campo-mensagem-contato {
+    width: 100%;
+}
 .campo-mensagem-contato textarea {
-    height: 75px;
+    width: 100%;
+    height: 140px;
     resize: vertical;
 }
 .preferencia {
