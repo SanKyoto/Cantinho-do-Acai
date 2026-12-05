@@ -710,6 +710,12 @@ a {
 .campo-contato input, .campo-contato select {
     height: 25px;
 }
+.campo-contato select {
+    height: 38px;
+    padding: 6px 8px;
+    font-size: 13px;
+    line-height: normal;
+}
 .campo-contato input:focus, .campo-contato select:focus, .campo-contato textarea:focus {
     border-color: var(--roxo-claro);
 }
