@@ -29,3 +29,54 @@ document.addEventListener("click", function(event) {
         faq.open = false;
     }
 })
+
+formulario.addEventListener("submit", function(event) {
+    event.preventDefault();
+    limparErros();
+    let valido = true;
+    if (nome.value.trim().length < 3) {
+        mostrarErro(nome, "Digite seu nome completo.");
+        valido = false;
+    }
+    if (!email.value.includes("@")) {
+        mostrarErro(email, "Digite um e-mail válido.");
+        valido = false;
+    }
+    if (senha.value.trim().length < 6) {
+        mostrarErro(senha, "A senha deve ter 6 caracteres.");
+        valido = false;
+    }
+    if (senha.value !== confirmarSenha.value) {
+        mostrarErro(confirmarSenha, "As senhas não são iguais.");
+        valido = false;
+    }
+    if (assunto.value === "") {
+        mostrarErro(assunto, "Escolha um assunto.");
+        valido = false;
+    }
+    if (mensagem.value.trim().length < 10) {
+        mostrarErro(mensagem, "Digite pelo menos 10 caracteres.");
+        valido = false;
+    }
+    if (valido) {
+        mostrarSucesso();
+    }
+});
+function mostrarErro(campo, texto) {
+    campo.classList.add("campo-invalido");
+
+    const erro = document.createElement("small");
+    erro.classList.add("erro-campo");
+    erro.textContent = texto;
+
+    campo.parentElement.appendChild(erro);
+}
+function limparErros() {
+    document.querySelectorAll(".erro-campo").forEach(function(erro) {
+        erro.remove();
+    });
+
+    document.querySelectorAll(".campo-invalido").forEach(function(campo) {
+        campo.classList.remove("campo-invalido");
+    });
+}
