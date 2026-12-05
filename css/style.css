@@ -635,7 +635,12 @@ botao_pequeno:hover {
 }
 .mensagem-sucesso {
     background-color: var(--creme);
-    color:e;
+    color:var(--verde-escuro);
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-top: 15px;
+    animation: aparecer 0.4s ease;
 }
 /* Página (produtos.html) - Marcos Vinícius Dias Oliveira */
 .re {
