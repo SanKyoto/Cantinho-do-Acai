@@ -9,7 +9,7 @@
 <body>
   <header class="header">
     <div class="container">
-      <a class="logo" href="#inicio" aria-label="Cantinho do Açaí - Início">
+      <a class="logo" href="index.html" aria-label="Cantinho do Açaí - Início">
         <span class="logo_simbolo"><img src="img\Logo Cantinho do Açaí com Berries (2).png" alt="logo_cantinho_do_acai"></span>
         <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
       </a>
@@ -20,119 +20,91 @@
         <a href="unidades.html">Unidades</a>
         <a href="contato.html">Contato</a>
       </nav>
-      <a class="botao_pequeno" href="#produtos">Garanta o <span>seu</span></a>
+      <a class="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
     </div>
   </header>
   <section class="banner-contato">
     <div class="container-vitor">
-      <h1>Vamos conversar?<br>
-      <span>Estamos aqui</span>
-      </h1>
+      <h1>Vamos conversar?<br><span>Estamos aqui</span></h1>
       <p>Envie sua dúvida, sugestão ou conte como foi sua experiência no Cantinho do Açaí</p>
     </div>
   </section>
   <main class="pagina-contato">
     <div class="contato-layout">
-        <section class="contato-info">
-          <span class="subtitulo-contato"> SEU RECADO É IMPORTANTE</span>
-          <h2>
-            Conte para nós o que <br>
-            você precisa.
-          </h2>
-          <div class="contato-detalhe">
-            <div class="icone-contato">✉️</div>
-            <div>
-              <strong>E-mail</strong>
-              <p>contato@cantinhodoacai.com</p>
-            </div>
+      <section class="contato-info">
+        <span class="subtitulo-contato"> SEU RECADO É IMPORTANTE</span>
+        <h2>Conte para nós o que <br>você precisa.</h2>
+        <div class="contato-detalhe">
+          <div class="icone-contato">✉️</div>
+          <div>
+            <strong>E-mail</strong>
+            <p>contato@cantinhodoacai.com</p>
           </div>
-          <div class="contato-detalhe">
-            <div class="icone-contato">✦</div>
-            <div>
-              <strong>Atendimento</strong>
-              <p>Serrinha dos Pintos - Rio Grande do Norte</p>
-            </div>
+          <div class="icone-contato">✦</div>
+          <div>
+            <strong>Atendimento</strong>
+            <p>Serrinha dos Pintos - Rio Grande do Norte</p>
           </div>
-          <details class="faq-contato">
-            <summary>
-              Dúvidas frequentes
-              <span>+</span>
-            </summary>
-            <p>
-              Nosso atendimento está disponível para esclarecer dúvidas, receber 
-              sugestões e ouvir sua opinião.
-            </p>
-          </details>
-        </section>
-        <section class="contato-card">
-          <h3>Envie sua mensagem</h3>
-          <p class="contato-texto-card">
-            Os campos marcados com * são obrigatórios.
-          </p>
-          <form class="form-contato">
-            <h4>Seus dados</h4>
-            <div class="form-grid">
-              <div class="campo-contato">
-                <label for="nome">Nome completo *</label>
-                <input type="text" id="nome" placeholder="Ex.: Marcos Dias" required>
-               </div>
-                <div class="campo-contato"> 
-                <label for="email">E-mail *</label>
-                <input type="email" id="email" placeholder="voce@email.com" required>
-               </div>
-                <div class="campo-contato">
-                <label for="senha">Crie uma senha *</label>
-                <input type="password" id="senha" placeholder="Mínimo de 6 caracteres" minlength="6" required>
-                </div>
-                <div class="campo-contato">
-                <label for="confirmar">Confirme sua senha *</label>
-                <input type="password" id="confirmar" placeholder="Digite a senha novamente" minlength="6" required>
-                </div>
-                <div class="campo-contato">
-                <label for="telefone">Telefone *</label>
-                <input type="tel" id="telefone" placeholder="(00) 00000-0000" required>
-              </div>
-              <div class="campo-contato">
-                <label for="assunto">Assunto *</label>
-                <select  id="assunto" required>
-                  <option value=" "> Selecione uma opção</option>
-                  <option>Dúvidas</option>
-                  <option>Sugestão</option>
-                  <option>Reclamação</option>
-                  <option>Elogio</option>
-                </select>
-              </div>
-             </div>  
-             <h4>Sua mensagem</h4>
-             <div class="campo-mensagem-contato">
-              <label for="mensagem">mensagem *</label>
-              <textarea id="mensagem" placeholder="Escreva sua mensagem (mínimo de 10 caracteres)" minlength="10" required></textarea>
-             </div>
-             <div class="preferencia">
-              <strong>Como prefre receber o retorno?</strong>
-              <label>
-                <input type="radio" name="retorno" value="email">
-                Por e-mail
-              </label>
-              <label>
-                <input type="radio" name="retorno" value="telefone">
-                Por telefone
-              </label>
-              <label>
-                <input type="checkbox" name="novidades">
-                Aceito receber novidades e ofertas
-              </label>
+        </div>
+        <details class="faq-contato">
+          <summary>Dúvidas frequentes<span>+</span></summary>
+          <p>Nosso atendimento está disponível para esclarecer dúvidas, receber sugestões e ouvir sua opinião.</p>
+        </details>
+      </section>
+      <section class="contato-card">
+        <h3>Envie sua mensagem</h3>
+        <p class="contato-texto-card">Os campos marcados com * são obrigatórios.</p>
+        <form class="form-contato">
+          <h4>Seus dados</h4>
+          <div class="form-grid">
+            <div class="campo-contato">
+              <label for="nome">Nome completo *</label>
+              <input type="text" id="nome" placeholder="Ex.: Marcos Dias" required>
             </div>
-            <div class="form-botoes">
-              <button type="submit" class="btn-enviar">
-                Enviar mensagem
-              </button>
-              <button type="reset" class="btn-limpar">
-                Limpar formulário
-              </button>
+            <div class="campo-contato"> 
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" placeholder="voce@email.com" required>
             </div>
-          </form>
-        </section>
+            <div class="campo-contato">
+              <label for="senha">Crie uma senha *</label>
+              <input type="password" id="senha" placeholder="Mínimo de 6 caracteres" minlength="6" required>
+            </div>
+            <div class="campo-contato">
+              <label for="confirmar">Confirme sua senha *</label>
+              <input type="password" id="confirmar" placeholder="Digite a senha novamente" minlength="6" required>
+            </div>
+            <div class="campo-contato">
+              <label for="telefone">Telefone *</label>
+              <input type="tel" id="telefone" placeholder="(00) 00000-0000" required>
+            </div>
+            <div class="campo-contato">
+              <label for="assunto">Assunto *</label>
+              <select  id="assunto" required>
+                <option value=" "> Selecione uma opção</option>
+                <option>Dúvidas</option>
+                <option>Sugestão</option>
+                <option>Reclamação</option>
+                <option>Elogio</option>
+              </select>
+            </div>
+          </div>  
+          <h4>Sua mensagem</h4>
+          <div class="campo-mensagem-contato">
+            <label for="mensagem">mensagem *</label>
+            <textarea id="mensagem" placeholder="Escreva sua mensagem (mínimo de 10 caracteres)" minlength="10" required></textarea>
+          </div>
+          <div class="preferencia">
+            <strong>Como prefre receber o retorno?</strong>
+            <label><input type="radio" name="retorno" value="email">Por e-mail</label>
+            <label><input type="radio" name="retorno" value="telefone">Por telefone</label>
+            <label><input type="checkbox" name="novidades">Aceito receber novidades e ofertas</label>
+          </div>
+          <div class="form-botoes">
+            <button type="submit" class="btn-enviar">Enviar mensagem</button>
+            <button type="reset" class="btn-limpar">Limpar formulário</button>
+          </div>
+        </form>
+      </section>
     </div>
   </main>
   <footer class="rodape">
@@ -157,9 +129,7 @@
       </div>
     </div>
     <div class="final_do_rodape">
-      <span>
-          © 2026 Cantinho do Açaí
-      </span>
+      <span>© 2026 Cantinho do Açaí</span>
       <a href="contato.html">Entre em contato</a>
     </div>
   </footer>
