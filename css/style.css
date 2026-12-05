@@ -967,5 +967,25 @@ a {
 .rodape_final {
     width: 100%;
 }
+.imagem_galeria {
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.imagem_galeria:hover {
+    transform: scale(1.03);
+}
+
+.modal_imagem {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
 
 
