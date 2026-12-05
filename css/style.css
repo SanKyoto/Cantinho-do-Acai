@@ -1,3 +1,4 @@
+/* Cores da Página */
 :root {
   --roxo: #40116f;
   --roxo-escuro: #25083f;
@@ -10,6 +11,7 @@
   --branco: #ffffff;
   --cinza-claro: #999999;
 }
+/* Estilização Geral */
 * {
     margin: 0;
     padding: 0;
@@ -20,6 +22,7 @@ body {
     background-color: var(--creme);
     color: var(--roxo);
 }
+/* Página (index.html) - Állefe Lauan dos Santos Queiroz */
 .header {
     background-color: var(--branco);
     padding: 15px 30px;
@@ -302,6 +305,7 @@ botao_pequeno:hover {
     font-size: 32px;
     margin-top: 10px;
 }
+/* Este rodapé será utilizado em todas as páginas */
 .rodape {
     background-color: var(--roxo-escuro);
     color: var(--branco);
@@ -367,6 +371,7 @@ botao_pequeno:hover {
     border-radius: 8px;
     font-size: 16px;
 }
+/* Página (contato.html) - Vítor Gabriel Morais Nascimento */
 .banner-contato {
     width: 100%;
     min-height: 191px;
@@ -459,6 +464,166 @@ botao_pequeno:hover {
     font-size: 12px;
     margin: 0;
 }
+.faq-contato {
+    background-color: var(--branco);
+    border-radius: 4px;
+    margin-top: 23px;
+    color: var(--roxo);
+}
+.faq-contato summary {
+    padding: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+.faq-contato summary::-webkit-details-marker {
+    display: none;
+}
+.faq-contato summary span {
+    font-size: 10px;
+}
+.faq-contato p {
+    padding: 0 10px 10px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--cinza);
+}
+.contato-card {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--branco);
+    border: 1px solid var(--branco);
+    border-radius: 11px;
+    padding: 20px 15px;
+    box-shadow: 0 4px 18px var(--texto);
+}
+.contato-card h3 {
+    color: var(--roxo-escuro);
+    font-size: 22px;
+    margin: 0 0 5px;
+}
+.contato-texto-card {
+    color: var(--cinza-claro);
+    font-size: 12px;
+    margin: 0 0 17px;
+}
+.form-contato h4 {
+    color: var(--roxo);
+    font-size: 14px;
+    margin: 18px 0 12px;
+    padding-top: 9px;
+    border-bottom: 1px solid var(--branco);
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 8px;
+}
+.campo-contato {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+.campo-contato label {
+    color: var(--texto);
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.campo-contato input, .campo-contato select, .campo-contato textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid var(--branco);
+    border-radius: 5px;
+    padding: 8px;
+    font-family: inherit;
+    color: var(--cinza);
+    background-color: var(--branco);
+    outline: none;
+    transition: border-color 0.2s;
+}
+.campo-contato input, .campo-contato select, .campo-contato textarea {
+    font-size: 13px;
+}
+.campo-contato input, .campo-contato select {
+    height: 30px;
+}
+.campo-contato select {
+    height: 38px;
+    padding: 6px 8px;
+    font-size: 13px;
+    line-height: normal;
+}
+.campo-contato input:focus, .campo-contato select:focus, .campo-contato textarea:focus {
+    border-color: var(--roxo-claro);
+}
+.campo-contato input::placeholder, .campo-contato textarea::placeholder {
+    height: 70px;
+    resize: vertical;
+}
+.campo-mensagem-contato {
+    width: 100%;
+}
+.campo-mensagem-contato textarea {
+    width: 100%;
+    height: 140px;
+    resize: vertical;
+}
+.preferencia {
+    margin-top: 20px;
+}
+.preferencia strong {
+    display: block;
+    font-size: 12px;
+    color: var(--cinza);
+    margin-bottom: 8px;
+}
+.preferencia label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: var(--cinza-claro);
+    margin: 6px 0;
+}
+.preferencia input {
+    width: 10px;
+    height: 10px;
+    margin: 0;
+    accent-color: var(--roxo);
+}
+.form-botoes {
+    display: flex;
+    gap: 8px;
+    margin-top: 18px;
+}
+.form-botoes button {
+    border: none;
+    border-radius: 5px;
+    padding: 11px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.btn-enviar{
+    background-color: var(--amarelo);
+    color: var(--roxo-escuro);
+}
+.btn-enviar:hover {
+    background-color: var(--amarelo);
+}
+.btn-limpar {
+    background-color: var(--creme);
+    color: var(--roxo-escuro);
+}
+.btn-limpar:hover {
+    background-color: var(--creme);
+}
+/* Página (produtos.html) - Marcos Vinícius Dias Oliveira */
 .re {
     color: #40116f;
     text-align: left;
@@ -554,6 +719,7 @@ th, td {
 th:last-child, td:last-child {
     width: 100%;
 }
+/* Páginas (opcoes1.html, opcoes2.html, opcoes3.html) - Marcos Vinícius Dias Oliveira */
 .cremesadionais{
     margin: 20px;
     padding: 20px ;
@@ -618,170 +784,7 @@ a {
     width: fit-content;
     z-index: 999;
 }
-.faq-contato {
-    background-color: var(--branco);
-    border-radius: 4px;
-    margin-top: 23px;
-    color: var(--roxo);
-}
-.faq-contato summary {
-    padding: 10px;
-    font-size: 13px;
-    font-weight: bold;
-    cursor: pointer;
-    list-style: none;
-    display: flex;
-    justify-content: space-between;
-}
-.faq-contato summary::-webkit-details-marker {
-    display: none;
-}
-.faq-contato summary span {
-    font-size: 10px;
-}
-.faq-contato p {
-    padding: 0 10px 10px;
-    font-size: 13px;
-    line-height: 1.5;
-    color: var(--cinza);
-}
-.contato-card {
-    width: 100%;
-    box-sizing: border-box;
-    background-color: var(--branco);
-    border: 1px solid var(--branco);
-    border-radius: 11px;
-    padding: 20px 15px;
-    box-shadow: 0 4px 18px var(--texto);
-}
-.contato-card h3 {
-    color: var(--roxo-escuro);
-    font-size: 22px;
-    margin: 0 0 5px;
-}
-.contato-texto-card {
-    color: var(--cinza-claro);
-    font-size: 12px;
-    margin: 0 0 17px;
-}
-.form-contato h4 {
-    color: var(--roxo);
-    font-size: 14px;
-    margin: 18px 0 12px;
-    padding-top: 9px;
-    border-bottom: 1px solid var(--branco);
-
-}
-.form-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 18px 8px;
-}
-.campo-contato {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-}
-.campo-contato label {
-    color: var(--texto);
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 5px;
-}
-.campo-contato input, 
-.campo-contato select,
-.campo-contato textarea {
-    width: 100%;
-    box-sizing: border-box;
-    border: 1px solid var(--branco);
-    border-radius: 5px;
-    padding: 8px;
-    font-family: inherit;
-    color: var(--cinza);
-    background-color: var(--branco);
-    outline: none;
-    transition: border-color 0.2s;
-}
-.campo-contato input,
-.campo-contato select,
-.campo-contato textarea {
-    font-size: 13px;
-}
-.campo-contato input, .campo-contato select {
-    height: 30px;
-}
-.campo-contato select {
-    height: 38px;
-    padding: 6px 8px;
-    font-size: 13px;
-    line-height: normal;
-}
-.campo-contato input:focus, .campo-contato select:focus, .campo-contato textarea:focus {
-    border-color: var(--roxo-claro);
-}
-.campo-contato input::placeholder, .campo-contato textarea::placeholder {
-    height: 70px;
-    resize: vertical;
-}
-.campo-mensagem-contato {
-    width: 100%;
-}
-.campo-mensagem-contato textarea {
-    width: 100%;
-    height: 140px;
-    resize: vertical;
-}
-.preferencia {
-    margin-top: 20px;
-}
-.preferencia strong {
-    display: block;
-    font-size: 12px;
-    color: var(--cinza);
-    margin-bottom: 8px;
-}
-.preferencia label {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    font-size: 12px;
-    color: var(--cinza-claro);
-    margin: 6px 0;
-}
-.preferencia input {
-    width: 10px;
-    height: 10px;
-    margin: 0;
-    accent-color: var(--roxo);
-}
-.form-botoes {
-    display: flex;
-    gap: 8px;
-    margin-top: 18px;
-}
-.form-botoes button {
-    border: none;
-    border-radius: 5px;
-    padding: 11px 12px;
-    font-size: 12px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.2s;
-}
-.btn-enviar{
-    background-color: var(--amarelo);
-    color: var(--roxo-escuro);
-}
-.btn-enviar:hover {
-    background-color: var(--amarelo);
-}
-.btn-limpar {
-    background-color: var(--creme);
-    color: var(--roxo-escuro);
-}
-.btn-limpar:hover {
-    background-color: var(--creme);
-}
+/* Página (sobre.html) - João Gabriel da Silva Galdino */
 .quem_somos {
     padding: 40px 0%;
     background-color: white;
@@ -802,18 +805,15 @@ a {
     gap: 30px;
     margin-bottom: 20px;
 }
-
 .texto_historia {
     flex: 1.2;
     color: var(--texto);
     line-height: 1.8;
     text-align: left;
 }
-
 .imagem_principal {
     flex: 1;
 }
-
 .imagem_principal img {
     width: 100%;
     height: 300px;
@@ -914,15 +914,24 @@ a {
     cursor: pointer;
     font-size: 18px;
 }
+/* Responsividade (Todas as páginas estão nesta responsividade), portanto, todos os integrantes contribuíram */
 @media (max-width: 360px) {
+    /* Parte de Állefe */
+
+    /* Parte de Vítor */
     .form-grid {
         grid-template-columns: 1fr;
     }
     .form-botoes {
         flex-wrap: wrap;
     }
+    /* Parte de Marcos */
+
+    /*Parte de João Gabriel */
+
 }
 @media (max-width: 600px) {
+    /* Parte de Állefe */
     .main {
         padding: 40px 20px;
     }
@@ -945,16 +954,19 @@ a {
     .selo strong {
         font-size: 12px;
     }
-    .historia {
+    .botao_hamburguer {
+        display: block;
+    }
+    .menu {
+        display: none;
         flex-direction: column;
+        width: 100%;
+        gap: 15px;
     }
-    .galeria,
-    .diferenciais {
-        grid-template-columns: 1fr;
+    .menu.aberto {
+        display: flex;
     }
-    .imagem_principal img {
-        height: 250px;
-    }
+    /* Parte de Vítor */
     .banner-contato {
         min-height: 180px;
     }
@@ -972,30 +984,24 @@ a {
     .contato-card {
         width: 100%;
     }
-    .botao_hamburguer {
-        display: block;
-    }
-    .menu {
-        display: none;
-        flex-direction: column;
-        width: 100%;
-        gap: 15px;
-    }
-    .menu.aberto {
-        display: flex;
-    }
+    /* Parte de Marcos */
+
+    /* Parte de João Gabriel */
     .historia {
         flex-direction: column;
     }
-    .galeria,
-    .diferenciais {
+    .galeria, .diferenciais {
         grid-template-columns: 1fr;
     }
-        .imagem_principal img {
+    .imagem_principal img {
+        height: 250px;
+    }
+    .imagem_principal img {
         height: 250px;
     }
 }
 @media (max-width: 900px) {
+    /* Parte de Állefe */
     .container_do_main {
         flex-direction: column;
         text-align: center;
@@ -1013,4 +1019,10 @@ a {
         width: 100%;
         max-width: 400px;
     }
+    /* Parte de Vítor */
+
+    /*Parte de Marcos */
+
+    /*Parte de João Gabriel */
+
 }
