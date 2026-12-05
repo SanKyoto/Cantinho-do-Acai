@@ -10,6 +10,7 @@
   --cinza: #716b75;
   --branco: #ffffff;
   --cinza-claro: #999999;
+  --vermelho: #e53935;
 }
 /* Estilização Geral */
 * {
@@ -622,6 +623,9 @@ botao_pequeno:hover {
 }
 .btn-limpar:hover {
     background-color: var(--creme);
+}
+.campo-invalido {
+    border: 1px;
 }
 /* Página (produtos.html) - Marcos Vinícius Dias Oliveira */
 .re {
