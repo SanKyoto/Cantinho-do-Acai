@@ -650,12 +650,12 @@ a {
     box-sizing: border-box;
     background-color: var(--branco);
     border: 1px solid var(--branco);
-    border-radius: 10px;
-    padding: 18px 15px;
-    box-shadow: 0 5px 20px var(--texto);
+    border-radius: 11px;
+    padding: 20px 15px;
+    box-shadow: 0 4px 18px var(--texto);
 }
 .contato-card h3 {
-    color: var(--texto);
+    color: var(--roxo-escuro);
     font-size: 22px;
     margin: 0 0 5px;
 }
@@ -667,8 +667,8 @@ a {
 .form-contato h4 {
     color: var(--roxo);
     font-size: 14px;
-    margin: 15px 0 10px;
-    padding-top: 8px;
+    margin: 18px 0 12px;
+    padding-top: 9px;
     border-bottom: 1px solid var(--branco);
 
 }
@@ -695,7 +695,7 @@ a {
     box-sizing: border-box;
     border: 1px solid var(--branco);
     border-radius: 5px;
-    padding: 8px 7px;
+    padding: 8px;
     font-family: inherit;
     color: var(--cinza);
     background-color: var(--branco);
@@ -708,7 +708,7 @@ a {
     font-size: 13px;
 }
 .campo-contato input, .campo-contato select {
-    height: 25px;
+    height: 30px;
 }
 .campo-contato select {
     height: 38px;
@@ -756,13 +756,13 @@ a {
 }
 .form-botoes {
     display: flex;
-    gap: 7px;
-    margin-top: 16px;
+    gap: 8px;
+    margin-top: 18px;
 }
 .form-botoes button {
     border: none;
     border-radius: 5px;
-    padding: 10px 11px;
+    padding: 11px 12px;
     font-size: 12px;
     font-weight: bold;
     cursor: pointer;
