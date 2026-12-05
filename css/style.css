@@ -418,14 +418,14 @@ botao_pequeno:hover {
 .subtitulo-contato {
     display: block;
     color: var(--roxo-escuro);
-    font-size: 21px;
+    font-size: 22px;
     font-weight: 800;
     letter-spacing: 1px;
     margin-bottom: 10px;
 }
 .contato-info h2 {
     color:var(--roxo-escuro);
-    font-size: 25px;
+    font-size: 28px;
     line-height: 1.12;
     letter-spacing: -0.5px;
     margin: 0 0 12px;
@@ -451,12 +451,12 @@ botao_pequeno:hover {
 .contato-detalhe strong {
     display: block;
     color: var(--roxo);
-    font-size: 13px;
+    font-size: 14px;
     margin-bottom: 4px;
 }
 .contato-detalhe p {
     color: var(--cinza);
-    font-size: 11px;
+    font-size: 12px;
     margin: 0;
 }
 .re {
@@ -626,7 +626,7 @@ a {
 }
 .faq-contato summary {
     padding: 10px;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: bold;
     cursor: pointer;
     list-style: none;
@@ -641,7 +641,7 @@ a {
 }
 .faq-contato p {
     padding: 0 10px 10px;
-    font-size: 12px;
+    font-size: 13px;
     line-height: 1.5;
     color: var(--cinza);
 }
@@ -656,17 +656,17 @@ a {
 }
 .contato-card h3 {
     color: var(--texto);
-    font-size: 20px;
+    font-size: 22px;
     margin: 0 0 5px;
 }
 .contato-texto-card {
     color: var(--cinza-claro);
-    font-size: 11px;
+    font-size: 12px;
     margin: 0 0 17px;
 }
 .form-contato h4 {
     color: var(--roxo);
-    font-size: 12px;
+    font-size: 14px;
     margin: 15px 0 10px;
     padding-top: 8px;
     border-bottom: 1px solid var(--branco);
@@ -684,7 +684,7 @@ a {
 }
 .campo-contato label {
     color: var(--texto);
-    font-size: 11px;
+    font-size: 12px;
     font-weight: bold;
     margin-bottom: 5px;
 }
@@ -705,7 +705,7 @@ a {
 .campo-contato input,
 .campo-contato select,
 .campo-contato textarea {
-    font-size: 12px;
+    font-size: 13px;
 }
 .campo-contato input, .campo-contato select {
     height: 25px;
@@ -726,7 +726,7 @@ a {
 }
 .preferencia strong {
     display: block;
-    font-size: 11px;
+    font-size: 12px;
     color: var(--cinza);
     margin-bottom: 8px;
 }
@@ -734,7 +734,7 @@ a {
     display: flex;
     align-items: center;
     gap: 5px;
-    font-size: 11px;
+    font-size: 12px;
     color: var(--cinza-claro);
     margin: 6px 0;
 }
@@ -753,7 +753,7 @@ a {
     border: none;
     border-radius: 5px;
     padding: 10px 11px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: bold;
     cursor: pointer;
     transition: 0.2s;
