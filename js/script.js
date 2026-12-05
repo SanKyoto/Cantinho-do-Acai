@@ -9,3 +9,11 @@ imagens.forEach(function(imagem) {
         modal.classList.add("ativo");
     });
 });
+fecharModal.addEventListener("click", function() {
+    modal.classList.remove("ativo");
+});
+modal.addEventListener("click", function(evento) {
+    if (evento.target === modal) {
+        modal.classList.remove("ativo");
+    }
+});
