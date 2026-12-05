@@ -9,3 +9,18 @@ const confirmarSenha = document.querySelector("#confirmar");
 const telefone = document.querySelector("#telefone");
 const assunto = document.querySelector("#assunto");
 const mensagem = document.querySelector("#mensagem");
+botaoLimpar.addEventListener ("click", function (event) {
+    event.preventDefault();
+    const confirmar = window.confirm(
+        "Tem certeza que deseja limpar todos os campos?"
+    );
+    if (confirmar) {
+        formulario.reset();
+        limparErros();
+        const sucesso = document.querySelector (".mensagem-sucesso");
+        if (sucesso) {
+            sucesso.remove();
+        }
+cartao.classList.remove ("animar-sucesso");
+    }
+});
