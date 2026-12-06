@@ -2,6 +2,7 @@ const imagens = document.querySelectorAll(".galeria img, .imagem_principal img")
 const modal = document.getElementById("modalImagem");
 const imagemAmpliada = document.getElementById("imagemAmpliada");
 const fecharModal = document.getElementById("fecharModal");
+// Abre a imagem ampliada
 imagens.forEach(function (imagem) {
     imagem.addEventListener("click", function () {
         imagemAmpliada.src = imagem.src;
@@ -9,6 +10,7 @@ imagens.forEach(function (imagem) {
         modal.classList.add("ativo");
     });
 });
+// Fecha o modal
 fecharModal.addEventListener("click", function () {
     modal.classList.remove("ativo");
 });
