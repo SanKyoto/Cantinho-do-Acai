@@ -1169,7 +1169,7 @@ td:last-child {
     cursor: pointer;
 }
 
-.card h3 {
+.card h2 {
     color: var(--amarelo);
     margin-bottom: 8px;
 }
