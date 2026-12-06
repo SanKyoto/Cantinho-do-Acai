@@ -927,6 +927,8 @@ botao_pequeno:hover {
     color: #f8c84b;
 }
 
+
+
 hr {
     margin-bottom: 20px;
 }
@@ -1015,7 +1017,11 @@ td:last-child {
 
 a {
     text-decoration: none;
-    color: var(--roxo);
+    color: #401568;
+}
+
+a:hover {
+    color: white;
 }
 
 #enviarpedido {
@@ -1032,21 +1038,54 @@ a {
     z-index: 999;
 }
 
-.detalhe-acai {
+
+.pagina-acai {
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    width: 100%;
+}
+
+.decoracao-acai-cima, .decoracao-acai-baixo {
     position: absolute;
-    width: 100px;
-    height: 100px;
-    background-color: #4b0872;
-    border-radius: 50% 20% 50% 30%;
-    transform: rotate(35deg);
-    opacity: 0.8;
-    z-index: 0;
+    z-index: -1;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    pointer-events: none;
+}
+
+.decoracao-acai-cima {
+    top: 0;
+    left: 0;
+}
+
+.decoracao-acai-baixo {
+    bottom: 0;
+    left: 0;
+}
+
+.dec{
+    z-index: 1;
+    position: relative;
+    width: 100%;
+}
+
+.tih2 {
+    position: relative;
+    z-index: 2;
+    display: table;
+    color: var(--roxo);
+    padding: 8px;
+    background: var(--lilas);
+    border-radius: 8px;
+    border: #25083f 2px solid;
 }
 
 /* Página (sobre.html) - João Gabriel da Silva Galdino */
 .quem_somos {
     padding: 40px 0%;
-    background-color: white;
+    background-color: var(--roxo);
 }
 
 .quem_somos h1 {
@@ -1198,13 +1237,11 @@ a {
     padding: 12px 18px;
     border-radius: 8px;
     cursor: pointer;
-    font-size: 18px;
 }
 
-.quem_somos {
-    background-color: #40116f;
+h1, h2, h3, p, img {
+  margin-left: 30px; 
 }
-
 /* Responsividade (Todas as páginas estão nesta responsividade), portanto, todos os integrantes contribuíram */
 
 @media (max-width: 900px) {
