@@ -19,32 +19,60 @@ coberturas.forEach((checkbox) => {
         }
     })
 });
-// Monta a mensagem do pedido
-const botaoPedido = document.querySelector("#enviarpedido");
-botaoPedido.addEventListener("click", () => {
-    const nomeCliente = prompt("Qual é o seu nome?");
-    if (!nomeCliente || nomeCliente.trim() === "") {
-        return;
-    }
-    const telefone = "5584996542947";
-    let mensagem = "NOVO PEDIDO - AÇAÍ COMPLETO\nValor: R$ 17,00\n\n";
-    mensagem += "Cliente: " + nomeCliente.trim() + "\n\n";
-    const categorias = [
-        { nome: "Cremes", classe: ".creme" },
-        { nome: "Sorvetes", classe: ".sorvetes" },
-        { nome: "Acompanhamentos", classe: ".acompanhamentos" },
-        { nome: "Coberturas", classe: ".coberturas" }
-    ];
-    categorias.forEach((categoria) => {
-        const selecionados = document.querySelectorAll(
-            categoria.classe + ":checked"
-        );
-        mensagem += categoria.nome + ":\n";
-        selecionados.forEach((item) => {
-            mensagem += "- " + item.parentElement.textContent.trim() + "\n";
-        });
-        mensagem += "\n";
+function adicionarCarrinho() {
+
+    // INFORMAÇÕES DO AÇAÍ
+    const nome = "Açaí";
+    const preco = 12.00;
+    const imagem = "img/acai300.png";
+
+    // BUSCA TODAS AS CHECKBOX MARCADAS
+    const selecionados = document.querySelectorAll(
+        ".dec input[type='checkbox']:checked"
+    );
+
+    // ARMAZENA OS ACOMPANHAMENTOS ESCOLHIDOS
+    const adicionais = [];
+
+    selecionados.forEach(item => {
+
+        // PEGA O TEXTO DO LABEL DA CHECKBOX
+        const label = item.closest("label");
+
+        if (label) {
+            adicionais.push(label.textContent.trim());
+        }
+
     });
-    const link = "https://wa.me/" + telefone + "?text=" + encodeURIComponent(mensagem);
-    window.open(link, "_blank", "noopener,noreferrer");
-});
+
+    // RECUPERA OS PRODUTOS JÁ SALVOS
+    let carrinho = JSON.parse(
+        localStorage.getItem("carrinho")
+    ) || [];
+
+    // CRIA O NOVO PRODUTO
+    const produto = {
+        nome: nome,
+        preco: preco,
+        imagem: imagem,
+        quantidade: 1,
+        adicionais: adicionais
+    };
+
+    // ADICIONA O PRODUTO AO CARRINHO
+    carrinho.push(produto);
+
+    // SALVA NO LOCALSTORAGE
+    localStorage.setItem(
+        "carrinho",
+        JSON.stringify(carrinho)
+    );
+
+    // LIMPA AS CHECKBOX SELECIONADAS
+    selecionados.forEach(item => {
+        item.checked = false;
+    });
+
+    alert("Açaí adicionado ao carrinho!");
+
+}
