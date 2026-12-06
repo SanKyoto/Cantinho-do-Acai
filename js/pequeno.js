@@ -1,50 +1,50 @@
-const escolhas=document.querySelectorAll('.creme, .sorvetes');
+const escolhas = document.querySelectorAll('.creme, .sorvetes');
 
-escolhas.forEach((checkbox)=>{
+escolhas.forEach((checkbox) => {
 
-checkbox.addEventListener('change',()=>{
+    checkbox.addEventListener('change', () => {
 
-    const marcados = document.querySelectorAll('.creme:checked, .sorvetes:checked');
+        const marcados = document.querySelectorAll('.creme:checked, .sorvetes:checked');
 
-    if(marcados.length>2){
-        checkbox.checked = false;
-        alert('Você só pode selecionar até 2 opções entre cremes e sorvetes.');
-    }
-})
-} );
+        if (marcados.length > 2) {
+            checkbox.checked = false;
+            alert('Você só pode selecionar até 2 opções entre cremes e sorvetes.');
+        }
+    })
+});
 
 
-const acompanhamentos=document.querySelectorAll('.acompanhamentos');
+const acompanhamentos = document.querySelectorAll('.acompanhamentos');
 
-acompanhamentos.forEach((checkbox)=>{
-    
-    checkbox.addEventListener('change',()=>{
+acompanhamentos.forEach((checkbox) => {
+
+    checkbox.addEventListener('change', () => {
 
         const marcados = document.querySelectorAll('.acompanhamentos:checked');
 
-        if(marcados.length>5){
+        if (marcados.length > 5) {
             checkbox.checked = false;
             alert('Você só pode selecionar até 5 acompanhamentos.');
         }
     })
-} );
+});
 
 
 
-const corbeturas=document.querySelectorAll('.coberturas');
+const corbeturas = document.querySelectorAll('.coberturas');
 
-corbeturas.forEach((checkbox)=>{
-    
-    checkbox.addEventListener('change',()=>{
+corbeturas.forEach((checkbox) => {
+
+    checkbox.addEventListener('change', () => {
 
         const marcados = document.querySelectorAll('.coberturas:checked');
 
-        if(marcados.length>1){
+        if (marcados.length > 1) {
             checkbox.checked = false;
             alert('Você só pode selecionar até 1 cobertura.');
         }
     })
-} );
+});
 
 const botao = document.querySelector("#enviarPedido");
 

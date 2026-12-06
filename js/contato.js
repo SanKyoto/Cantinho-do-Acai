@@ -9,7 +9,7 @@ const confirmarSenha = document.querySelector("#confirmar");
 const telefone = document.querySelector("#telefone");
 const assunto = document.querySelector("#assunto");
 const mensagem = document.querySelector("#mensagem");
-botaoLimpar.addEventListener ("click", function (event) {
+botaoLimpar.addEventListener("click", function (event) {
     event.preventDefault();
     const confirmar = window.confirm(
         "Tem certeza que deseja limpar todos os campos?"
@@ -17,20 +17,20 @@ botaoLimpar.addEventListener ("click", function (event) {
     if (confirmar) {
         formulario.reset();
         limparErros();
-        const sucesso = document.querySelector (".mensagem-sucesso");
+        const sucesso = document.querySelector(".mensagem-sucesso");
         if (sucesso) {
             sucesso.remove();
         }
-cartao.classList.remove ("animar-sucesso");
+        cartao.classList.remove("animar-sucesso");
     }
 });
-document.addEventListener("click", function(event) {
-    if(faq&&faq.open&&!faq.contains(event.target)) {
+document.addEventListener("click", function (event) {
+    if (faq && faq.open && !faq.contains(event.target)) {
         faq.open = false;
     }
 })
 
-formulario.addEventListener("submit", function(event) {
+formulario.addEventListener("submit", function (event) {
     event.preventDefault();
     limparErros();
     let valido = true;
@@ -72,18 +72,18 @@ function mostrarErro(campo, texto) {
     campo.parentElement.appendChild(erro);
 }
 function limparErros() {
-    document.querySelectorAll(".erro-campo").forEach(function(erro) {
+    document.querySelectorAll(".erro-campo").forEach(function (erro) {
         erro.remove();
     });
 
-    document.querySelectorAll(".campo-invalido").forEach(function(campo) {
+    document.querySelectorAll(".campo-invalido").forEach(function (campo) {
         campo.classList.remove("campo-invalido");
     });
 }
 function mostrarSucesso() {
     let aviso = document.querySelector(".mensagem-sucesso");
     if (!aviso) {
-        aviso=document.createElement("div:");
+        aviso = document.createElement("div:");
         aviso.classList.add("mensagem-sucesso");
         formulario.appendChild(aviso);
     }
@@ -91,24 +91,24 @@ function mostrarSucesso() {
         "Validação concluída! Seus dados estão corretos.";
     cartao.classList.remove("animar-sucesso");
     void cartao.offsetWidht;
-    cartao.classList.add(animar-sucesso);
+    cartao.classList.add(animar - sucesso);
 }
 document.querySelectorAll(".campo-contato input, .campo-contato select, .campo-contato textarea")
-.forEach(function(campo) {
-    campo.addEventListener("input", function() {
-        campo.classList.remove("campo-invalido");
-        const grupo = campo.closest(".campo-contato");
-        const erro = grupo.querySelector(".erro-campo");
-        if (erro) {
-            erro.remove();
-        }
+    .forEach(function (campo) {
+        campo.addEventListener("input", function () {
+            campo.classList.remove("campo-invalido");
+            const grupo = campo.closest(".campo-contato");
+            const erro = grupo.querySelector(".erro-campo");
+            if (erro) {
+                erro.remove();
+            }
+        });
+        campo.addEventListener("change", function () {
+            campo.classList.remove("campo-invalido");
+            const grupo = campo.closest(".campo-contato");
+            const erro = grupo.querySelector(".erro-campo");
+            if (erro) {
+                erro.remove();
+            }
+        });
     });
-    campo.addEventListener("change", function() {
-        campo.classList.remove("campo-invalido");
-        const grupo = campo.closest(".campo-contato");
-        const erro = grupo.querySelector(".erro-campo");
-        if (erro) {
-            erro.remove();
-        }
-    });
-});
