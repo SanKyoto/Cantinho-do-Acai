@@ -251,6 +251,7 @@ botao_pequeno:hover {
 }
 .sobre_imagem img {
     width: 100%;
+    height: auto;
     border-radius: 20px;
 }
 .sobre_texto {
