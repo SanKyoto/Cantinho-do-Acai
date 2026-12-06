@@ -1062,7 +1062,7 @@ a {
 }
 
 .nosso_espaco {
-    background-color: #ffffff;
+    background-color: var(--white);
     margin-top: 40px;
 }
 
@@ -1095,7 +1095,7 @@ a {
     grid-template-columns: repeat(3, 1fr);
     gap: 15px;
     padding: 20px 0;
-    background-color: white;
+    background-color: var(--white);
 }
 
 .card {
@@ -1111,6 +1111,10 @@ a {
 .card h3 {
     color: var(--branco);
     margin-bottom: 8px;
+}
+
+.card p {
+    color: var(--branco);
 }
 
 .card:hover {
