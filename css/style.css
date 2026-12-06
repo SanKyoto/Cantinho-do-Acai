@@ -694,6 +694,23 @@ botao_pequeno:hover {
     height: 70px;
     resize: vertical;
 }
+.campo-contato input:hover,
+.campo-contato select:hover,
+.campo-contato textarea:hover {
+    border-color: var(--roxo-claro);
+}
+
+.campo-contato input:invalid,
+.campo-contato select:invalid,
+.campo-contato textarea:invalid {
+    border-color: var(--vermelho);
+}
+
+.campo-contato input:focus:invalid,
+.campo-contato select:focus:invalid,
+.campo-contato textarea:focus:invalid {
+    outline: 1px solid var(--vermelho);
+}
 
 .campo-mensagem-contato {
     width: 100%;
