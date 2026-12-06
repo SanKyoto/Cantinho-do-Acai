@@ -616,7 +616,21 @@ botao_pequeno:hover {
     padding-top: 9px;
     border-bottom: 1px solid var(--branco);
 }
-
+.form-contato fieldset {
+    border: none;
+    padding: 0;
+    margin: 0 0 20px;
+    min-width: 0;
+}
+.form-contato legend {
+    color: var(--roxo);
+    font-size: 14px;
+    font-weight: bold;
+    width: 100%;
+    padding: 8px 0;
+    margin-bottom: 12px;
+    border-bottom: 1px solid var(--branco);
+}
 .form-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
