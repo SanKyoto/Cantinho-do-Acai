@@ -1,26 +1,25 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
+ 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cantinho do Açaí</title>
+    <title>Sobre | Cantinho do Açaí</title>
     <meta name="description" content="Conheça o Cantinho do Açaí, nossos produtos, sabores e combinações especiais.">
     <link rel="stylesheet" href="css/style.css">
 </head>
-
+ 
 <body>
     <header class="header">
         <div class="container">
             <a class="logo" href="index.html" aria-label="Cantinho do Açaí - Início">
-                <span class="logo_simbolo"><img src="img/Logo Cantinho do Açaí com Berries (2).png"
-                        alt="logo_cantinho_do_acai"></span>
+                <span class="logo_simbolo"><img src="img/Logo Cantinho do Açaí com Berries (2).png" alt="Logo do Cantinho do Açaí"></span>
                 <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
             </a>
-            <button id="botao_hamburguer" class="botao_hamburguer">☰ Menu</button>
+            <button id="botao_hamburguer" aria-controls="menu" aria-expanded="false" class="botao_hamburguer">☰ Menu</button>
             <nav class="menu" id="menu" aria-label="Menu principal">
                 <a href="index.html">Início</a>
-                <a href="sobre.html">Quem somos</a>
+                <a href="sobre.html" aria-current="page">Quem somos</a>
                 <a href="produtos.html">Produtos</a>
                 <a href="contato.html">Contato</a>
             </nav>
@@ -33,8 +32,7 @@
             <p class="subtitulo">Uma história feita de sabor, cuidado e bons momentos.</p>
             <div class="historia">
                 <div class="imagem_principal">
-                    <img src="https://blog.ebaconline.com.br/blog/wp-content/uploads/2024/11/13-equipe-de-alta-performance-o-que-e-principais-caracteristicas-vantagens-como-criar-uma-equipe-de-alta-desempenho.jpg"
-                        alt="Equipe do Cantinho do Açaí">
+                    <img src="https://blog.ebaconline.com.br/blog/wp-content/uploads/2024/11/13-equipe-de-alta-performance-o-que-e-principais-caracteristicas-vantagens-como-criar-uma-equipe-de-alta-desempenho.jpg" alt="Imagem da equipe do Cantinho do Açaí">
                 </div>
                 <div class="texto_historia">
                     <h2>Nossa história</h2>
@@ -71,8 +69,8 @@
             </div>
         </section>
         <div class="modal_imagem" id="modalImagem">
-            <button class="fechar_modal" id="fecharModal">X</button>
-            <img id="imagemAmpliada" src="" alt="">
+            <button class="fechar_modal" id="fecharModal" aria-label="Fechar imagem">X</button>
+            <img id="imagemAmpliada" src="img/tigela_de_acai.jpg" alt="">
         </div>
     </main>
     <footer class="rodape">
@@ -93,9 +91,7 @@
             <div>
                 <h2 class="titulo_do_rodape">Acompanhe</h2>
                 <p>Novidades, sabores e combinações especiais.</p>
-                <a class="instagram"
-                    href="https://www.instagram.com/irmaosdiasdeliveryoficial?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw=="
-                    target="_blank">Instagram do Cantinho do Açaí</a>
+                <a class="instagram" href="https://www.instagram.com/irmaosdiasdeliveryoficial?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram do Cantinho do Açaí</a>
             </div>
         </div>
         <div class="final_do_rodape">
@@ -104,7 +100,7 @@
         </div>
     </footer>
     <script src="js/index.js"></script>
-    <script src="js\sobre.js"></script>
+    <script src="js/sobre.js"></script>
 </body>
-
+ 
 </html>
