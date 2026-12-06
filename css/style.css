@@ -153,6 +153,12 @@ botao_pequeno:hover {
     flex-wrap: wrap;
     gap: 20px;
 }
+.main_botoes a {
+    transition: 0.3s;
+}
+.main_botoes a:hover {
+    opacity: 0.85;
+}
 .botao {
     background-color: var(--amarelo);
     color: var(--roxo-escuro);
@@ -169,7 +175,6 @@ botao_pequeno:hover {
     text-decoration: none;
     font-weight: bold;
 }
-
 .botao2:hover {
     color: var(--amarelo);
 }
@@ -307,6 +312,16 @@ botao_pequeno:hover {
     font-size: 32px;
     margin-top: 10px;
 }
+.botao_hamburguer {
+    display: none;
+    background-color: var(--roxo);
+    color: var(--branco);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
 /* Este rodapé será utilizado em todas as páginas */
 .rodape {
     background-color: var(--roxo-escuro);
@@ -363,15 +378,6 @@ botao_pequeno:hover {
 .final_do_rodape a {
     color: var(--branco);
     text-decoration: none;
-}
-.botao_hamburguer {
-    display: none;
-    background-color: var(--roxo);
-    color: var(--branco);
-    padding: 10px 20px;
-    border: none;
-    border-radius: 8px;
-    font-size: 16px;
 }
 /* Página (contato.html) - Vítor Gabriel Morais Nascimento */
 .banner-contato {
