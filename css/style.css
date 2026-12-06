@@ -1296,6 +1296,83 @@ h1, h2, h3, p, img {
     /* Parte de Marcos */
 
     /* Parte de João Gabriel */
+
+    @media (max-width: 768px) {
+
+    .header .container {
+        flex-wrap: wrap;
+    }
+
+    .botao_hamburguer {
+        display: block;
+    }
+
+    #menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+
+    #menu.aberto {
+        display: flex;
+    }
+
+    #botao_pequeno {
+        display: none;
+    }
+
+    .historia {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagem_principal {
+        width: 100%;
+    }
+
+    .imagem_principal img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+    }
+
+    .texto_historia {
+        width: 100%;
+    }
+
+    .galeria {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .galeria img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+
+    .diferenciais {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .rodape_conteudo {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .final_do_rodape {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
 }
 
 @media (max-width: 600px) {
