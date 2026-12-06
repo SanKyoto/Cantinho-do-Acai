@@ -1004,7 +1004,7 @@ td:last-child {
     border: 1px solid var(--borda);
 }
 
-#enviarpedido {
+.enviarpedido {
     border-radius: 10px;
     border: 1px solid var(--roxo);
     background-color: var(--cinza-botao);
@@ -1016,6 +1016,11 @@ td:last-child {
     margin-right: 20px;
     width: fit-content;
     z-index: 999;
+}
+
+.enviarpedido:hover {
+    background-color: var(--roxo);
+    color: var(--branco);
 }
 
 .pagina-acai {
