@@ -1,7 +1,12 @@
 console.log("Pagina inicial carregada")
 
-const botaoMenu = document.getElementById("botao_hamburguer");
+const botao = document.getElementById("botao_hamburguer");
 const menu = document.getElementById("menu");
-botaoMenu.addEventListener("click", function() {
+botao.addEventListener("click", function () {
     menu.classList.toggle("aberto");
+    if (menu.classList.contains("aberto")) {
+        botao.textContent = "Fechar";
+    } else {
+        botao.textContent = "☰ Menu";
+    }
 });
