@@ -45,12 +45,12 @@ formulario.addEventListener("submit", function (event) {
         mostrarErro(nome, "Digite seu nome completo.");
         valido = false;
     }
-    if (!email.value.trim().includes("@")) {
+    if (!email.value.trim().includes("@") || !email.validity.valid) {
         mostrarErro(email, "Digite um e-mail válido.");
         valido = false;
     }
     const numerosTelefone = telefone.value.replace(/\D/g, "");
-    if (numerosTelefone.length < 10 || numerosTelefone.length > 11) {
+    if (numerosTelefone.length < 10 || numerosTelefone.length > 11 || !telefone.validity.valid) {
         mostrarErro(telefone, "Digite um telefone válido.");
         valido = false;
     }
@@ -114,4 +114,11 @@ function removerErroCampo(event) {
             erro.remove();
         }
     }
+}
+function removerSucesso() {
+    const sucesso = document.querySelector(".mensagem-sucesso");
+    if (sucesso) {
+        sucesso.remove();
+    }
+    cartao.classList.remove("animar-sucesso");
 }

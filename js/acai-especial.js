@@ -30,10 +30,15 @@ coberturas.forEach((checkbox) => {
     })
 });
 // Monta a mensagem do pedido
-const botao = document.querySelector("#enviarpedido");
-botao.addEventListener("click", () => {
+const botaoPedido = document.querySelector("#enviarpedido");
+botaoPedido.addEventListener("click", () => {
+    const nomeCliente = prompt("Qual é o seu nome?");
+    if (!nomeCliente || nomeCliente.trim() === "") {
+        return;
+    }
     const telefone = "5584996542947";
     let mensagem = "NOVO PEDIDO - AÇAÍ ESPECIAL\nValor: R$ 15,00\n\n";
+    mensagem += "Cliente: " + nomeCliente.trim() + "\n\n";
     const categorias = [
         { nome: "Cremes", classe: ".creme" },
         { nome: "Sorvetes", classe: ".sorvetes" },
