@@ -1,26 +1,30 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cantinho do Açaí</title>
-    <link rel="stylesheet" href="css\style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cantinho do Açaí</title>
+  <meta name="description" content="Conheça o Cantinho do Açaí, nossos produtos, sabores e combinações especiais.">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
   <header class="header">
     <div class="container">
       <a class="logo" href="index.html" aria-label="Cantinho do Açaí - Início">
-        <span class="logo_simbolo"><img src="img\Logo Cantinho do Açaí com Berries (2).png" alt="logo_cantinho_do_acai"></span>
+        <span class="logo_simbolo"><img src="img/Logo Cantinho do Açaí com Berries (2).png"
+            alt="logo_cantinho_do_acai"></span>
         <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
       </a>
-      <nav class="menu" aria-label="Menu principal">
+      <button id="botao_hamburguer" class="botao_hamburguer">☰ Menu</button>
+      <nav class="menu" id="menu" aria-label="Menu principal">
         <a href="index.html">Início</a>
         <a href="sobre.html">Quem somos</a>
         <a href="produtos.html">Produtos</a>
-        <a href="unidades.html">Unidades</a>
         <a href="contato.html">Contato</a>
       </nav>
-      <a class="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
+      <a class="botao_pequeno" id="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
     </div>
   </header>
   <section class="banner-contato">
@@ -54,91 +58,65 @@
       <section class="contato-card">
         <h3>Envie sua mensagem</h3>
         <p class="contato-texto-card">Os campos marcados com * são obrigatórios.</p>
-<form class="form-contato" action="#" method="post">
-    <h4>Seus dados</h4>
-    <div class="form-grid">
-        <div class="campo-contato">
-            <label for="nome">Nome completo *</label>
-            <input type="text" id="nome" name="nome"
-                placeholder="Ex.: Marcos Dias" required>
-        </div>
-        <div class="campo-contato">
-            <label for="email">E-mail *</label>
-            <input type="email" id="email" name="email"
-                placeholder="voce@email.com" required>
-        </div>
-        <div class="campo-contato">
-            <label for="senha">Crie uma senha *</label>
-            <input type="password" id="senha" name="senha"
-                placeholder="Mínimo de 6 caracteres"
-                minlength="6" required>
-        </div>
-        <div class="campo-contato">
-            <label for="confirmar">Confirme sua senha *</label>
-            <input type="password" id="confirmar"
-                name="confirmar_senha"
-                placeholder="Digite a senha novamente"
-                minlength="6" required>
-        </div>
-        <div class="campo-contato">
-            <label for="telefone">Telefone *</label>
-            <input type="tel" id="telefone" name="telefone"
-                placeholder="(00) 00000-0000" required>
-        </div>
-        <div class="campo-contato">
-            <label for="assunto">Assunto *</label>
-            <select id="assunto" name="assunto" required>
-                <option value="" selected disabled>
-                    Selecione uma opção
-                </option>
-                <option value="duvidas">Dúvidas</option>
-                <option value="sugestao">Sugestão</option>
-                <option value="reclamacao">Reclamação</option>
-                <option value="elogio">Elogio</option>
-            </select>
-        </div>
-    </div>
-    <h4>Sua mensagem</h4>
-    <div class="campo-mensagem-contato">
-        <label for="mensagem">Mensagem *</label>
-        <textarea id="mensagem" name="mensagem"
-            placeholder="Escreva sua mensagem (mínimo de 10 caracteres)"
-            minlength="10" required></textarea>
-    </div>
-    <div class="preferencia">
-        <strong>Como prefere receber o retorno?</strong>
-        <label for="retorno-email">
-            <input type="radio" id="retorno-email"
-                name="retorno" value="email">
-            Por e-mail
-        </label>
-        <label for="retorno-telefone">
-            <input type="radio" id="retorno-telefone"
-                name="retorno" value="telefone">
-            Por telefone
-        </label>
-        <label for="novidades">
-            <input type="checkbox" id="novidades"
-                name="novidades" value="sim">
-            Aceito receber novidades e ofertas
-        </label>
-    </div>
-    <div class="form-botoes">
-        <button type="submit" class="btn-enviar">
-            Enviar mensagem
-        </button>
-        <button type="reset" class="btn-limpar">
-            Limpar formulário
-        </button>
-    </div>
-</form>
+        <form class="form-contato">
+          <h4>Seus dados</h4>
+          <div class="form-grid">
+            <div class="campo-contato">
+              <label for="nome">Nome completo *</label>
+              <input type="text" id="nome" placeholder="Ex.: Marcos Dias" required>
+            </div>
+            <div class="campo-contato">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" placeholder="voce@email.com" required>
+            </div>
+            <div class="campo-contato">
+              <label for="senha">Crie uma senha *</label>
+              <input type="password" id="senha" placeholder="Mínimo de 6 caracteres" minlength="6" required>
+            </div>
+            <div class="campo-contato">
+              <label for="confirmar">Confirme sua senha *</label>
+              <input type="password" id="confirmar" placeholder="Digite a senha novamente" minlength="6" required>
+            </div>
+            <div class="campo-contato">
+              <label for="telefone">Telefone *</label>
+              <input type="tel" id="telefone" placeholder="(00) 00000-0000" required>
+            </div>
+            <div class="campo-contato">
+              <label for="assunto">Assunto *</label>
+              <select id="assunto" required>
+                <option value=" "> Selecione uma opção</option>
+                <option>Dúvidas</option>
+                <option>Sugestão</option>
+                <option>Reclamação</option>
+                <option>Elogio</option>
+              </select>
+            </div>
+          </div>
+          <h4>Sua mensagem</h4>
+          <div class="campo-mensagem-contato">
+            <label for="mensagem">mensagem *</label>
+            <textarea id="mensagem" placeholder="Escreva sua mensagem (mínimo de 10 caracteres)" minlength="10"
+              required></textarea>
+          </div>
+          <div class="preferencia">
+            <strong>Como prefre receber o retorno?</strong>
+            <label><input type="radio" name="retorno" value="email">Por e-mail</label>
+            <label><input type="radio" name="retorno" value="telefone">Por telefone</label>
+            <label><input type="checkbox" name="novidades">Aceito receber novidades e ofertas</label>
+          </div>
+          <div class="form-botoes">
+            <button type="submit" class="btn-enviar">Enviar mensagem</button>
+            <button type="reset" class="btn-limpar">Limpar formulário</button>
+          </div>
+        </form>
       </section>
     </div>
   </main>
   <footer class="rodape">
     <div class="rodape_conteudo">
       <div class="rodape_logo">
-        <a href="index.html"><img src="img/Logo Cantinho do Açaí com Berries (2).png" alt="Logo do Cantinho do Açaí"></a>
+        <a href="index.html"><img src="img/Logo Cantinho do Açaí com Berries (2).png"
+            alt="Logo do Cantinho do Açaí"></a>
         <p>Sabor do Brasil, energia para o seu dia.</p>
       </div>
       <div>
@@ -146,14 +124,15 @@
         <ul class="navegacao_do_rodape">
           <li><a href="sobre.html">Nossa história</a></li>
           <li><a href="produtos.html">Cardápio</a></li>
-          <li><a href="unidades.html">Nossas unidades</a></li>
           <li><a href="contato.html">Fale conosco</a></li>
         </ul>
       </div>
       <div>
         <h2 class="titulo_do_rodape">Acompanhe</h2>
         <p>Novidades, sabores e combinações especiais.</p>
-        <a class="instagram" href="https://www.instagram.com/irmaosdiasdeliveryoficial?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==" target="_blank">Instagram do Cantinho do Açai</a>
+        <a class="instagram"
+          href="https://www.instagram.com/irmaosdiasdeliveryoficial?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw=="
+          target="_blank">Instagram do Cantinho do Açaí</a>
       </div>
     </div>
     <div class="final_do_rodape">
@@ -161,6 +140,8 @@
       <a href="contato.html">Entre em contato</a>
     </div>
   </footer>
+  <script src="js/index.js"></script>
   <script src="js/contato.js"></script>
 </body>
-</html>
+
+</html
