@@ -1,13 +1,9 @@
-
 const formulario = document.querySelector(".form-contato");
 const botaoLimpar = document.querySelector(".btn-limpar");
 const cartao = document.querySelector(".contato-card");
 const faq = document.querySelector(".faq-contato");
-
 const nome = document.querySelector("#nome");
 const email = document.querySelector("#email");
-const senha = document.querySelector("#senha");
-const confirmarSenha = document.querySelector("#confirmar");
 const telefone = document.querySelector("#telefone");
 const assunto = document.querySelector("#assunto");
 const mensagem = document.querySelector("#mensagem");
@@ -30,7 +26,7 @@ if (faq) {
     faq.addEventListener("toggle", function () {
         faq.classList.toggle("faq-aberta", faq.open);
     });
-
+ 
     // Fecha a FAQ quando clicar fora dela
     document.addEventListener("click", function (event) {
         if (faq.open && !faq.contains(event.target)) {
@@ -39,8 +35,10 @@ if (faq) {
         }
     });
 }
+// Valida os campos antes de concluir
 formulario.addEventListener("submit", function (event) {
     event.preventDefault();
+    removerSucesso();
     limparErros();
     let valido = true;
     if (nome.value.trim().length < 3) {
@@ -49,14 +47,6 @@ formulario.addEventListener("submit", function (event) {
     }
     if (!email.value.trim().includes("@")) {
         mostrarErro(email, "Digite um e-mail válido.");
-        valido = false;
-    }
-    if (senha.value.trim().length < 6) {
-        mostrarErro(senha, "A senha deve ter pelo menos 6 caracteres.");
-        valido = false;
-    }
-    if (senha.value !== confirmarSenha.value) {
-        mostrarErro(confirmarSenha, "As senhas não são iguais.");
         valido = false;
     }
     const numerosTelefone = telefone.value.replace(/\D/g, "");
@@ -76,6 +66,7 @@ formulario.addEventListener("submit", function (event) {
         mostrarSucesso();
     }
 });
+// Mostra os erros junto aos campos
 function mostrarErro(campo, texto) {
     campo.classList.add("campo-invalido");
     const erro = document.createElement("small");
@@ -91,6 +82,7 @@ function limparErros() {
         campo.classList.remove("campo-invalido");
     });
 }
+// Exibe a confirmação da validação
 function mostrarSucesso() {
     let aviso = document.querySelector(".mensagem-sucesso");
     if (!aviso) {
@@ -110,6 +102,7 @@ document.querySelectorAll(
     campo.addEventListener("change", removerErroCampo);
 });
 function removerErroCampo(event) {
+    removerSucesso();
     const campo = event.target;
     campo.classList.remove("campo-invalido");
     const grupo = campo.closest(
@@ -117,7 +110,6 @@ function removerErroCampo(event) {
     );
     if (grupo) {
         const erro = grupo.querySelector(".erro-campo");
-
         if (erro) {
             erro.remove();
         }
