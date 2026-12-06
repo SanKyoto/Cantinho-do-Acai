@@ -1003,13 +1003,13 @@ a {
     .botao_hamburguer {
         display: block;
     }
-    .menu {
+    #menu {
         display: none;
-        flex-direction: column;
         width: 100%;
+        flex-direction: column;
         gap: 15px;
     }
-    .menu.aberto {
+    #menu.aberto {
         display: flex;
     }
     /* Parte de Vítor */
