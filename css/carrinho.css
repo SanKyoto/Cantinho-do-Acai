@@ -1,0 +1,134 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CONFIGURAÇÕES DO CORPO */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f1f7;
+    color: #302337;
+}
+
+/* CABEÇALHO */
+.header-carrinho {
+    background-color: #48145e;
+    color: white;
+    padding: 30px 8%;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.carrinho-container {
+    display: grid;
+
+    /* Produtos ocupam mais espaço que o resumo */
+    grid-template-columns: 2fr 1fr;
+
+    gap: 30px;
+    padding: 40px 8%;
+    align-items: start;
+}
+
+/* LISTA DE PRODUTOS */
+.lista-produtos {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/* CADA PRODUTO */
+.produto {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* IMAGENS DOS PRODUTOS */
+.produto img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* INFORMAÇÕES DO PRODUTO */
+.info {
+    flex: 1;
+}
+
+/* CONTROLE DE QUANTIDADE */
+.quantidade {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+/* BOTÕES DE QUANTIDADE */
+.quantidade button {
+    padding: 6px 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #eee;
+}
+
+/* BOTÃO REMOVER */
+.remover {
+    color: #d32f2f;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* RESUMO DA COMPRA */
+.resumo-compra {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/* LINHAS DO RESUMO */
+.linha-resumo,
+.linha-total {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+/* BOTÃO FINALIZAR */
+.btn-finalizar {
+    width: 100%;
+    padding: 15px;
+    background-color: #48145e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.btn-finalizar:hover {
+    background-color: #672184;
+}
+
+/* ADAPTAÇÃO PARA CELULARES E TABLETS */
+@media (max-width: 768px) {
+
+    .carrinho-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .produto img {
+        width: 85px;
+        height: 85px;
+    }
+}
