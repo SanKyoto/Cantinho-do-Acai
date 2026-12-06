@@ -997,6 +997,17 @@ a {
     z-index: 999;
 }
 
+.detalhe-acai {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #4b0872;
+    border-radius: 50% 20% 50% 30%;
+    transform: rotate(35deg);
+    opacity: 0.8;
+    z-index: 0;
+}
+
 /* Página (sobre.html) - João Gabriel da Silva Galdino */
 .quem_somos {
     padding: 40px 0%;
