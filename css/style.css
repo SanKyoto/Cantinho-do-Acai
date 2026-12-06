@@ -1375,6 +1375,13 @@ a {
     .contato-card {
         width: 100%;
     }
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contato-card {
+        padding: 18px 12px;
+    }
 
     /* Parte de Marcos */
 
@@ -1402,9 +1409,6 @@ a {
     }
     .form-botoes {
         flex-wrap: wrap;
-    }
-    .contato-card {
-        padding: 18px 12px;
     }
 
     /* Parte de Marcos */
