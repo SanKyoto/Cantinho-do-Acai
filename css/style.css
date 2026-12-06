@@ -1019,6 +1019,18 @@ a {
     #menu.aberto {
         display: flex;
     }
+    .main_botoes {
+    flex-direction: column;
+    gap: 10px;
+    }
+    .main_botoes a {
+    text-align: center;
+    }
+    .destaques_do_main {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    }
     /* Parte de Vítor */
     .banner-contato {
         min-height: 180px;
