@@ -961,6 +961,9 @@ td:last-child {
 }
 
 /* Páginas (opcoes1.html, opcoes2.html, opcoes3.html) - Marcos Vinícius Dias Oliveira */
+
+
+
 .cremesadionais {
     margin: 20px;
     padding: 20px;
@@ -1042,7 +1045,7 @@ a:hover {
 .pagina-acai {
     position: relative;
     isolation: isolate;
-    overflow: clip;
+    overflow: visible;
     width: 100%;
 }
 
@@ -1298,6 +1301,30 @@ a:hover {
 
     /* Parte de Marcos */
 
+    @media screen and (max-width: 900px) {
+
+    .pagina-acai,
+    .pagina-produtos {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .pagina-acai img,
+    .pagina-produtos img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .pagina-acai .container,
+    .pagina-produtos .container {
+        width: 95%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+
     /* Parte de João Gabriel */
 }
 
@@ -1424,6 +1451,39 @@ a:hover {
 
     /* Parte de Marcos */
 
+    @media screen and (max-width: 600px) {
+
+    .pagina-acai .container,
+    .pagina-produtos .container {
+        width: 100%;
+        padding: 0 12px;
+        box-sizing: border-box;
+    }
+
+    .pagina-acai h1,
+    .pagina-produtos h1 {
+        font-size: 1.7rem;
+    }
+
+    .pagina-acai h2,
+    .pagina-produtos h2 {
+        font-size: 1.4rem;
+    }
+
+    .pagina-acai p,
+    .pagina-produtos p {
+        font-size: 0.9rem;
+    }
+
+    .pagina-acai img,
+    .pagina-produtos img {
+        max-width: 100%;
+        height: auto;
+    }
+
+}
+
+
     /* Parte de João Gabriel */
     .historia {
         flex-direction: column;
@@ -1451,6 +1511,35 @@ a:hover {
     }
 
     /* Parte de Marcos */
+
+   @media screen and (max-width: 360px) {
+
+    .pagina-acai .container,
+    .pagina-produtos .container {
+        padding: 0 8px;
+    }
+
+    .pagina-acai h1,
+    .pagina-produtos h1 {
+        font-size: 1.4rem;
+    }
+
+    .pagina-acai h2,
+    .pagina-produtos h2 {
+        font-size: 1.2rem;
+    }
+
+    .pagina-acai h3,
+    .pagina-produtos h3 {
+        font-size: 1rem;
+    }
+
+    .pagina-acai p,
+    .pagina-produtos p {
+        font-size: 0.8rem;
+    }
+
+}
 
     /* Parte de João Gabriel */
 }
