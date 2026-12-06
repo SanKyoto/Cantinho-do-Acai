@@ -30,8 +30,8 @@ coberturas.forEach((checkbox) => {
     })
 });
 // Monta a mensagem do pedido
-const botao = document.querySelector("#enviarpedido");
-botao.addEventListener("click", () => {
+const botaoPedido = document.querySelector("#enviarpedido");
+botaoPedido.addEventListener("click", () => {
     const telefone = "5584996542947";
     let mensagem = "NOVO PEDIDO - AÇAÍ TRADICIONAL\nValor: R$ 12,00\n\n";
     const categorias = [
