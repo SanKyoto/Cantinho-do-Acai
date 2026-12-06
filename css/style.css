@@ -1062,8 +1062,8 @@ a {
 }
 
 .nosso_espaco {
-    padding: 40px 30px 50px;
-    background-color: white;
+    background-color: #ffffff;
+    margin-top: 40px;
 }
 
 .nosso_espaco h2 {
@@ -1099,7 +1099,7 @@ a {
 }
 
 .card {
-    background-color: #fff3c4;
+    background-color: var(--roxa);
     padding: 20px;
     border-radius: 15px;
     text-align: left;
@@ -1109,13 +1109,13 @@ a {
 }
 
 .card h3 {
-    color: var(--roxo);
+    color: var(--branco);
     margin-bottom: 8px;
 }
 
 .card:hover {
     transform: translateY(-10px) scale(1.03);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 10px 25px var(--roxo);
 }
 
 .imagem_galeria {
