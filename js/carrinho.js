@@ -96,7 +96,8 @@ function finalizarCompra() {
         total += produto.preco * produto.quantidade;
     }
     mensagem += "Entrega: R$ " + taxaEntrega.toFixed(2) + "\nTotal: R$ " + total.toFixed(2);
-    window.open("https://wa.me/5584996542947?text=" + encodeURIComponent(mensagem), "_blank", "noopener,noreferrer");
+    window.location.href = "https://wa.me/5584996542947?text=" + encodeURIComponent(mensagem);
 }
-document.getElementById("finalizarCompra").addEventListener("click", finalizarCompra);
 mostrarProdutos();
+
+document.getElementById("finalizarCompra").addEventListener("click", finalizarCompra);
