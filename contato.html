@@ -17,12 +17,13 @@
             alt="logo_cantinho_do_acai"></span>
         <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
       </a>
-      <button id="botao_hamburguer" class="botao_hamburguer">☰ Menu</button>
+      <button id="botao_hamburguer" aria-controls="menu" aria-expanded="false" class="botao_hamburguer">☰ Menu</button>
       <nav class="menu" id="menu" aria-label="Menu principal">
         <a href="index.html">Início</a>
         <a href="sobre.html">Quem somos</a>
         <a href="produtos.html">Produtos</a>
         <a href="contato.html" aria-current="page">Contato</a>
+        <a href="carrinho.html">Meu Carrinho</a>
       </nav>
       <a class="botao_pequeno" id="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
     </div>
@@ -70,16 +71,6 @@
               <div class="campo-contato">
                 <label for="email">E-mail *</label>
                 <input type="email" id="email" name="email" placeholder="voce@email.com" maxlength="120" required>
-              </div>
-              <div class="campo-contato">
-                <label for="senha">Crie uma senha *</label>
-                <input type="password" id="senha" name="senha" placeholder="Mínimo de 6 caracteres" minlength="6"
-                  maxlength="30" required>
-              </div>
-              <div class="campo-contato">
-                <label for="confirmar">Confirme sua senha *</label>
-                <input type="password" id="confirmar" name="confirmar_senha" placeholder="Digite a senha novamente"
-                  minlength="6" maxlength="30" required>
               </div>
               <div class="campo-contato">
                 <label for="telefone">Telefone *</label>
@@ -167,4 +158,4 @@
   <script src="js/contato.js"></script>
 </body>
 
-</html
+</html>

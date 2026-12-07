@@ -26,7 +26,7 @@ if (faq) {
     faq.addEventListener("toggle", function () {
         faq.classList.toggle("faq-aberta", faq.open);
     });
- 
+
     // Fecha a FAQ quando clicar fora dela
     document.addEventListener("click", function (event) {
         if (faq.open && !faq.contains(event.target)) {

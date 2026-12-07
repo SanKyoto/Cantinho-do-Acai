@@ -35,9 +35,9 @@ coberturas.forEach((checkbox) => {
 
 
 function adicionarCarrinho() {
-    const nome = "Açaí";
+    const nome = "Açaí Tradicional";
     const preco = 12.00;
-    const imagem = "img/acai300.png";
+    const imagem = "img/acai1.png";
 
     const selecionados = document.querySelectorAll(
         ".dec input[type='checkbox']:checked"
@@ -71,3 +71,5 @@ function adicionarCarrinho() {
 
     window.location.href = "carrinho.html";
 }
+const botaoPedido = document.querySelector("#enviarpedido");
+botaoPedido.addEventListener("click", adicionarCarrinho);

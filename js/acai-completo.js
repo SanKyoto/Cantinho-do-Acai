@@ -20,37 +20,23 @@ coberturas.forEach((checkbox) => {
     })
 });
 function adicionarCarrinho() {
-
-    
-    const nome = "Açaí";
+    const nome = "Açaí Completo";
     const preco = 17.00;
-    const imagem = "img/acai300.png";
-
-   
+    const imagem = "img/açaí3.png";
     const selecionados = document.querySelectorAll(
         ".dec input[type='checkbox']:checked"
     );
-
-    
     const adicionais = [];
-
     selecionados.forEach(item => {
-
-       
         const label = item.closest("label");
-
         if (label) {
             adicionais.push(label.textContent.trim());
         }
 
     });
-
-    
     let carrinho = JSON.parse(
         localStorage.getItem("carrinho")
     ) || [];
-
-    
     const produto = {
         nome: nome,
         preco: preco,
@@ -58,21 +44,16 @@ function adicionarCarrinho() {
         quantidade: 1,
         adicionais: adicionais
     };
-
-    
     carrinho.push(produto);
-
-    
     localStorage.setItem(
         "carrinho",
         JSON.stringify(carrinho)
     );
-
-    
     selecionados.forEach(item => {
         item.checked = false;
     });
-
     alert("Açaí adicionado ao carrinho!");
-
+    window.location.href = "carrinho.html";
 }
+const botaoPedido = document.querySelector("#enviarpedido");
+botaoPedido.addEventListener("click", adicionarCarrinho);

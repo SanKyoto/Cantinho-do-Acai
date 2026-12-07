@@ -1,80 +1,65 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
-    <meta charset="UTF-8">
-    <!-- Permite adaptação para celular, tablet e computador -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Meu Carrinho</title>
-
-    <!-- Conexão com o arquivo CSS -->
-    <link rel="stylesheet" href="CSS/carrinho.css">
-    <link rel="stylesheet" href="CSS/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Carrinho</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/carrinho.css">
 </head>
 
-<body>
-
-    <!-- CABEÇALHO DA PÁGINA -->
-    <header class="header">
+<body class="pagina-carrinho">
+  <header class="header">
     <div class="container">
       <a class="logo" href="index.html" aria-label="Cantinho do Açaí - Início">
         <span class="logo_simbolo"><img src="img/Logo Cantinho do Açaí com Berries (2).png"
             alt="logo_cantinho_do_acai"></span>
         <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
       </a>
-      <button id="botao_hamburguer" class="botao_hamburguer">☰ Menu</button>
+      <button id="botao_hamburguer" aria-controls="menu" aria-expanded="false" class="botao_hamburguer">☰ Menu</button>
       <nav class="menu" id="menu" aria-label="Menu principal">
         <a href="index.html">Início</a>
         <a href="sobre.html">Quem somos</a>
         <a href="produtos.html">Produtos</a>
         <a href="contato.html">Contato</a>
+        <a href="carrinho.html" aria-current="page">Meu Carrinho</a>
       </nav>
       <a class="botao_pequeno" id="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
     </div>
   </header>
-
-    <main class="carrinho-container">
-
-       
-        <section class="lista-produtos" id="lista-produtos">
-            <!-- Os produtos serão inseridos pelo JavaScript -->
-        </section>
-
-        <!-- RESUMO DA COMPRA -->
-        <aside class="resumo-compra">
-
-            <h2>Resumo do pedido</h2>
-
-            <!-- VALORES DA COMPRA -->
-            <div class="linha-resumo">
-                <span>Subtotal:</span>
-                <span id="subtotal">R$ 0,00</span>
-            </div>
-
-            <div class="linha-resumo">
-                <span>Taxa de entrega:</span>
-                <span id="entrega">R$ 0,00</span>
-            </div>
-
-            <hr>
-
-            <!-- VALOR TOTAL -->
-            <div class="linha-total">
-                <strong>Total:</strong>
-                <strong id="total">R$ 0,00</strong>
-            </div>
-
-            <!-- BOTÃO DE FINALIZAÇÃO -->
-            <button class="btn-finalizar" onclick="finalizarCompra()">
-                Finalizar pedido
-            </button>
-
-        </aside>
-
-    </main>
-
-<footer class="rodape">
+  <main>
+    <section class="header-carrinho">
+      <h1>Meu carrinho</h1>
+    </section>
+    <div class="carrinho-container">
+      <section class="lista-produtos">
+        <h2>Seus produtos</h2>
+        <div id="lista-produtos">
+        </div>
+      </section>
+      <aside class="resumo-compra">
+        <h2>Resumo do pedido</h2>
+        <div class="linha-resumo">
+          <span>Subtotal:</span>
+          <span id="subtotal">R$ 0,00</span>
+        </div>
+        <div class="linha-resumo">
+          <span>Taxa de entrega:</span>
+          <span id="entrega">R$ 0,00</span>
+        </div>
+        <hr>
+        <div class="linha-total">
+          <strong>Total:</strong>
+          <strong id="total">R$ 0,00</strong>
+        </div>
+        <button type="button" class="btn-finalizar" id="finalizarCompra">
+          Finalizar pedido
+        </button>
+      </aside>
+    </div>
+  </main>
+  <footer class="rodape">
     <div class="rodape_conteudo">
       <div class="rodape_logo">
         <a href="index.html"><img src="img/Logo Cantinho do Açaí com Berries (2).png"
@@ -92,7 +77,9 @@
       <div>
         <h2 class="titulo_do_rodape">Acompanhe</h2>
         <p>Novidades, sabores e combinações especiais.</p>
-        <a class="instagram" href="https://www.instagram.com/irmaosdiasdeliveryoficial?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram do Cantinho do Açaí</a>
+        <a class="instagram"
+          href="https://www.instagram.com/irmaosdiasdeliveryoficial?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw=="
+          target="_blank" rel="noopener noreferrer">Instagram do Cantinho do Açaí</a>
       </div>
     </div>
     <div class="final_do_rodape">
@@ -100,9 +87,8 @@
       <a href="contato.html">Entre em contato</a>
     </div>
   </footer>
-
-    <!-- CONEXÃO COM O JAVASCRIPT -->
-    <script src="js/carrinho.js"></script>
-
+  <script src="js/index.js"></script>
+  <script src="js/carrinho.js"></script>
 </body>
+
 </html>

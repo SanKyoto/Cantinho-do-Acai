@@ -30,37 +30,28 @@ coberturas.forEach((checkbox) => {
     })
 });
 function adicionarCarrinho() {
-
-    // INFORMAÇÕES DO AÇAÍ
-    const nome = "Açaí";
+    // Informações do açaí
+    const nome = "Açaí Especial";
     const preco = 15.00;
-    const imagem = "img/acai300.png";
-
-    // BUSCA TODAS AS CHECKBOX MARCADAS
+    const imagem = "img/acai2.png";
+    // Busca todas as checkbox marcadas
     const selecionados = document.querySelectorAll(
         ".dec input[type='checkbox']:checked"
     );
-
-    // ARMAZENA OS ACOMPANHAMENTOS ESCOLHIDOS
+    // Armazena os acompanhamentos escolhidos
     const adicionais = [];
-
     selecionados.forEach(item => {
-
-        // PEGA O TEXTO DO LABEL DA CHECKBOX
+        // Pega o texto do label do checkbox
         const label = item.closest("label");
-
         if (label) {
             adicionais.push(label.textContent.trim());
         }
-
     });
-
-    // RECUPERA OS PRODUTOS JÁ SALVOS
+    // Recupera os produtos já salvos
     let carrinho = JSON.parse(
         localStorage.getItem("carrinho")
     ) || [];
-
-    // CRIA O NOVO PRODUTO
+    // Cria o novo produto
     const produto = {
         nome: nome,
         preco: preco,
@@ -68,21 +59,19 @@ function adicionarCarrinho() {
         quantidade: 1,
         adicionais: adicionais
     };
-
-    // ADICIONA O PRODUTO AO CARRINHO
+    // Adiciona o produto ao carrinho
     carrinho.push(produto);
-
-    // SALVA NO LOCALSTORAGE
+    // Salva no localstorage
     localStorage.setItem(
         "carrinho",
         JSON.stringify(carrinho)
     );
-
-    // LIMPA AS CHECKBOX SELECIONADAS
+    // Limpa as checkbox selecionadas
     selecionados.forEach(item => {
         item.checked = false;
     });
-
     alert("Açaí adicionado ao carrinho!");
-
+    window.location.href = "carrinho.html";
 }
+const botaoPedido = document.querySelector("#enviarpedido");
+botaoPedido.addEventListener("click", adicionarCarrinho);

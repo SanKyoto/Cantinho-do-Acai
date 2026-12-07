@@ -17,15 +17,15 @@
             alt="logo_cantinho_do_acai"></span>
         <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
       </a>
-      <button id="botao_hamburguer" class="botao_hamburguer">☰ Menu</button>
+      <button id="botao_hamburguer" aria-controls="menu" aria-expanded="false" class="botao_hamburguer">☰ Menu</button>
       <nav class="menu" id="menu" aria-label="Menu principal">
         <a href="index.html">Início</a>
         <a href="sobre.html">Quem somos</a>
         <a href="produtos.html" aria-current="location">Produtos</a>
         <a href="contato.html">Contato</a>
         <a href="carrinho.html" class="btn-carrinho">
-    🛒 Meu Carrinho
-</a>
+          🛒 Meu Carrinho
+        </a>
       </nav>
       <a class="botao_pequeno" id="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
     </div>
@@ -95,7 +95,7 @@
           <label class="opcao"><input type="checkbox" class="sorvetes">Chiclete Com Banana</label>
         </div>
       </section>
-      <button  class="enviarpedido"  onclick="adicionarCarrinho()">Adicionar ao Carrinho</button>
+      <button type="button" class="enviarpedido" id="enviarpedido">Adicionar ao Carrinho</button>
     </main>
     <img src="img/parte-de-baixo.png" class="decoracao-acai-baixo" alt="">
   </div>

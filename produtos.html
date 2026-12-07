@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body  class="pagina-produtos">
+<body class="pagina-produtos">
   <header class="header">
     <div class="container">
       <a class="logo" href="index.html" aria-label="Cantinho do Açaí - Início">
@@ -17,12 +17,13 @@
             alt="logo_cantinho_do_acai"></span>
         <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
       </a>
-      <button id="botao_hamburguer" class="botao_hamburguer">☰ Menu</button>
+      <button id="botao_hamburguer" aria-controls="menu" aria-expanded="false" class="botao_hamburguer">☰ Menu</button>
       <nav class="menu" id="menu" aria-label="Menu principal">
         <a href="index.html">Início</a>
         <a href="sobre.html">Quem somos</a>
-        <a href="produtos.html">Produtos</a>
+        <a href="produtos.html" aria-current="page">Produtos</a>
         <a href="contato.html">Contato</a>
+        <a href="carrinho.html">Meu Carrinho</a>
       </nav>
       <a class="botao_pequeno" id="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
     </div>
@@ -30,68 +31,70 @@
   <main>
     <h1 class="re"><strong>Escolha, combine e<br><span class="apr">aproveite!</span></strong></h1>
     <p class="p">Do açaí tradicional aos acompanhamentos especiais: tem opção para todos os gostos</p>
-    <section class="categorias">
-      <button>Todos</button>
-      <button>Açaí tradicional</button>
-      <button>Combinações</button>
-      <button>Adicionais</button>
-    </section>
     <section class="cardapio">
-      <div class="produto">
+      <article class="produto">
         <img src="img/acai1.png" alt="Açaí Tradicional" class="img">
         <h2>Açaí Tradicional</h2>
         <p>Pode conter no máximo 2 cremes e 5 adicionais.</p>
         <strong>Valor: R$ 12,00</strong>
-        <button><a href="acai-tradicional.html">Montar</a></button>
-      </div>
-      <div class="produto">
+        <a class="botao_montar" href="acai-tradicional.html">Montar</a>
+      </article>
+      <article class="produto">
         <img src="img/acai2.png" alt="Açaí Especial" class="img">
         <h2>Açaí Especial</h2>
         <p>Pode conter no máximo 4 cremes e 7 adicionais.</p>
         <strong>Valor: R$ 15,00</strong>
-        <button><a href="acai-especial.html">Montar</a></button>
-      </div>
-      <div class="produto">
+        <a class="botao_montar" href="acai-especial.html">Montar</a>
+      </article>
+      <article class="produto">
         <img src="img/açaí3.png" alt="Açaí Completo" class="img">
         <h2>Açaí Completo</h2>
         <p>Pode conter no máximo 6 cremes e todos os adicionais disponíveis.</p>
         <strong>Valor: R$ 17,00</strong>
-        <button><a href="acai-completo.html">Montar</a></button>
-      </div>
+        <a class="botao_montar" href="acai-completo.html">Montar</a>
+      </article>
     </section>
     <hr>
     <hr>
     <section class="tamanhos">
       <h2>Tamanhos e Preços</h2>
       <table>
-        <tr id="ca">
-          <th>Tamanho</th>
-          <th>Descrição</th>
-          <th>Preço</th>
-        </tr>
-        <tr>
-          <td>300 ml</td>
-          <td>Ideal para experimentar</td>
-          <td>R$ 12,00</td>
-        </tr>
-        <tr>
-          <td>500 ml</td>
-          <td>Perfeito para compartilhar</td>
-          <td>R$ 15,00</td>
-        </tr>
-        <tr>
-          <td>700 ml</td>
-          <td>Para quem quer mais</td>
-          <td>R$ 17,00</td>
-        </tr>
+        <caption>Tamanhos disponíveis e seus preços</caption>
+        <thead>
+          <tr id="ca">
+            <th scope="col">Tamanho</th>
+            <th scope="col">Descrição</th>
+            <th scope="col">Preço</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>300 ml</td>
+            <td>Ideal para experimentar</td>
+            <td>R$ 12,00</td>
+          </tr>
+          <tr>
+            <td>500 ml</td>
+            <td>Perfeito para compartilhar</td>
+            <td>R$ 15,00</td>
+          </tr>
+          <tr>
+            <td>700 ml</td>
+            <td>Para quem quer mais</td>
+            <td>R$ 17,00</td>
+          </tr>
+        </tbody>
       </table>
     </section>
-    <h3>Mais Vendidos</h3>
+    <h2>Mais Vendidos</h2>
     <ol class="liol">
-      <li class="liol"><strong>Açaí Tradicional:</strong> Açaí, Creme de Ninho, Creme de Ovo Maltine, Leite em Pó, Flocos de Arroz, Granola, M&M, Canudinho e Cobertura de Chocolate.</li>
-      <li class="liol"><strong>Açaí Especial:</strong> Açaí, Creme de Ninho, Creme de Ovo Maltine, Creme de Avelã com Cacau, Energético, Leite em Pó, Flocos de Arroz, Granola, M&M, Canudinho, Amendoin, Coco, Maltine em Flocos e Coberturas de Morango e Chocolate.</li>
-      </ol>
-</main>
+      <li class="liol"><strong>Açaí Tradicional:</strong> Açaí, Creme de Ninho, Creme de Ovo Maltine, Leite em Pó,
+        Flocos de Arroz, Granola, M&M, Canudinho e Cobertura de Chocolate.</li>
+      <li class="liol"><strong>Açaí Especial:</strong> Açaí, Creme de Ninho, Creme de Ovo Maltine, Creme de Avelã com
+        Cacau, Energético, Leite em Pó, Flocos de Arroz, Granola, M&M, Canudinho, Amendoin, Coco, Maltine em Flocos e
+        Coberturas de Morango e Chocolate.</li>
+    </ol>
+  </main>
   <footer class="rodape">
     <div class="rodape_conteudo">
       <div class="rodape_logo">
@@ -110,7 +113,9 @@
       <div>
         <h2 class="titulo_do_rodape">Acompanhe</h2>
         <p>Novidades, sabores e combinações especiais.</p>
-        <a class="instagram" href="https://www.instagram.com/irmaosdiasdeliveryoficial?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==" target="_blank">Instagram do Cantinho do Açaí</a>
+        <a class="instagram"
+          href="https://www.instagram.com/irmaosdiasdeliveryoficial?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw=="
+          target="_blank">Instagram do Cantinho do Açaí</a>
       </div>
     </div>
     <div class="final_do_rodape">
@@ -119,7 +124,6 @@
     </div>
   </footer>
   <script src="js/index.js"></script>
-  <script src="js\produtos.js"></script>
 </body>
 
 </html>
