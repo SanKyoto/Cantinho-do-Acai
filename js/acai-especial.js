@@ -33,7 +33,7 @@ function adicionarCarrinho() {
 
     // INFORMAÇÕES DO AÇAÍ
     const nome = "Açaí";
-    const preco = 12.00;
+    const preco = 15.00;
     const imagem = "img/acai300.png";
 
     // BUSCA TODAS AS CHECKBOX MARCADAS
