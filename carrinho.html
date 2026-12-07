@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -17,7 +18,11 @@
             alt="logo_cantinho_do_acai"></span>
         <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
       </a>
+
+      <!-- aria-controls indica qual elemento o botão controla.
+           aria-expanded informa se o menu está aberto ou fechado. -->
       <button id="botao_hamburguer" aria-controls="menu" aria-expanded="false" class="botao_hamburguer">☰ Menu</button>
+
       <nav class="menu" id="menu" aria-label="Menu principal">
         <a href="index.html">Início</a>
         <a href="sobre.html">Quem somos</a>
@@ -28,20 +33,30 @@
       <a class="botao_pequeno" id="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
     </div>
   </header>
+
   <main>
     <section class="header-carrinho">
       <h1>Meu carrinho</h1>
     </section>
+
     <div class="carrinho-container">
       <section class="lista-produtos">
         <h2>Seus produtos</h2>
+
+        <!-- Esta div começa vazia. O JavaScript adiciona aqui
+             os produtos escolhidos pelo cliente. -->
         <div id="lista-produtos">
         </div>
       </section>
+
+      <!-- O aside representa um conteúdo complementar:
+           neste caso, o resumo dos valores da compra. -->
       <aside class="resumo-compra">
         <h2>Resumo do pedido</h2>
         <div class="linha-resumo">
           <span>Subtotal:</span>
+
+          <!-- Os IDs permitem que o JavaScript atualize os preços automaticamente. -->
           <span id="subtotal">R$ 0,00</span>
         </div>
         <div class="linha-resumo">
@@ -53,12 +68,16 @@
           <strong>Total:</strong>
           <strong id="total">R$ 0,00</strong>
         </div>
+
+        <!-- O ID finalizarCompra é usado pelo JavaScript
+             para identificar o botão e executar a finalização do pedido. -->
         <button type="button" class="btn-finalizar" id="finalizarCompra">
     Finalizar pedido
 </button>
       </aside>
     </div>
   </main>
+
   <footer class="rodape">
     <div class="rodape_conteudo">
       <div class="rodape_logo">
@@ -87,7 +106,11 @@
       <a href="contato.html">Entre em contato</a>
     </div>
   </footer>
+
+  <!-- Conecta o JavaScript responsável por mostrar os produtos,
+       atualizar quantidades, calcular valores e finalizar o pedido. -->
   <script src="js/carrinho.js"></script>
 </body>
 
 </html>
+```

@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -17,7 +18,11 @@
             alt="logo_cantinho_do_acai"></span>
         <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
       </a>
+
+      <!-- Botão que controla a abertura e o fechamento do menu em telas menores. -->
       <button id="botao_hamburguer" aria-controls="menu" aria-expanded="false" class="botao_hamburguer">☰ Menu</button>
+
+      <!-- Menu principal de navegação do site. -->
       <nav class="menu" id="menu" aria-label="Menu principal">
         <a href="index.html">Início</a>
         <a href="sobre.html">Quem somos</a>
@@ -30,13 +35,19 @@
       <a class="botao_pequeno" id="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
     </div>
   </header>
+
   <div class="pagina-acai">
     <img src="img/parte-de-cima.png" class="decoracao-acai-cima" alt="">
+
+    <!-- Área principal onde o cliente escolhe os ingredientes do açaí. -->
     <main class="dec">
       <h1>Açaí completo</h1>
+
+      <!-- Cada seção organiza os ingredientes por categoria. -->
       <section class="cremesadicionais">
         <h2 class="tih2">Cremes</h2>
         <div class="opcoes">
+          <!-- Os checkboxes permitem selecionar mais de uma opção. A classe identifica cada categoria no JavaScript. -->
           <label class="opcao"><input type="checkbox" class="creme">Ninho</label>
           <label class="opcao"><input type="checkbox" class="creme">Ninho Trufado</label>
           <label class="opcao"><input type="checkbox" class="creme">Energético</label>
@@ -53,6 +64,7 @@
           <label class="opcao"><input type="checkbox" class="creme">Uva ao Vinho</label>
         </div>
       </section>
+
       <section class="cremesadicionais">
         <h2 class="tih2">Acompanhamentos</h2>
         <div class="opcoes">
@@ -70,6 +82,7 @@
           <label class="opcao"><input type="checkbox" class="acompanhamentos">M&M</label>
         </div>
       </section>
+
       <section class="cremesadicionais">
         <h2 class="tih2">Coberturas</h2>
         <div class="opcoes">
@@ -83,6 +96,7 @@
           <label class="opcao"><input type="checkbox" class="coberturas">Charope de Guaraná</label>
         </div>
       </section>
+
       <section class="cremesadicionais">
         <h2 class="tih2">Sorvetes</h2>
         <div class="opcoes">
@@ -95,10 +109,14 @@
           <label class="opcao"><input type="checkbox" class="sorvetes">Chiclete Com Banana</label>
         </div>
       </section>
+
+      <!-- O ID permite que o JavaScript encontre o botão para adicionar o pedido ao carrinho. -->
       <button type="button" class="enviarpedido" id="enviarpedido">Adicionar ao Carrinho</button>
     </main>
+
     <img src="img/parte-de-baixo.png" class="decoracao-acai-baixo" alt="">
   </div>
+
   <footer class="rodape ">
     <div class="rodape_conteudo">
       <div class="rodape_logo">
@@ -127,8 +145,11 @@
       <a href="contato.html">Entre em contato</a>
     </div>
   </footer>
+
+  <!-- Arquivos JavaScript responsáveis pelo menu e pelas opções do açaí completo. -->
   <script src="js/index.js"></script>
   <script src="js/acai-completo.js"></script>
 </body>
 
 </html>
+```

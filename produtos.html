@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -17,7 +18,11 @@
             alt="logo_cantinho_do_acai"></span>
         <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
       </a>
+
       <button id="botao_hamburguer" aria-controls="menu" aria-expanded="false" class="botao_hamburguer">☰ Menu</button>
+
+      <!-- nav identifica a área de navegação.
+           aria-current indica que esta é a página atual. -->
       <nav class="menu" id="menu" aria-label="Menu principal">
         <a href="index.html">Início</a>
         <a href="sobre.html">Quem somos</a>
@@ -25,12 +30,17 @@
         <a href="contato.html">Contato</a>
         <a href="carrinho.html">Meu Carrinho</a>
       </nav>
+
       <a class="botao_pequeno" id="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
     </div>
   </header>
+
+  <!-- main representa o conteúdo principal da página. -->
   <main>
     <h1 class="re"><strong>Escolha, combine e<br><span class="apr">aproveite!</span></strong></h1>
     <p class="p">Do açaí tradicional aos acompanhamentos especiais: tem opção para todos os gostos</p>
+
+    <!-- article representa um conteúdo independente, neste caso, cada produto do cardápio. -->
     <section class="cardapio">
       <article class="produto">
         <img src="img/acai1.png" alt="Açaí Tradicional" class="img">
@@ -39,6 +49,7 @@
         <strong>Valor: R$ 12,00</strong>
         <a class="botao_montar" href="acai-tradicional.html">Montar</a>
       </article>
+
       <article class="produto">
         <img src="img/acai2.png" alt="Açaí Especial" class="img">
         <h2>Açaí Especial</h2>
@@ -46,6 +57,7 @@
         <strong>Valor: R$ 15,00</strong>
         <a class="botao_montar" href="acai-especial.html">Montar</a>
       </article>
+
       <article class="produto">
         <img src="img/açaí3.png" alt="Açaí Completo" class="img">
         <h2>Açaí Completo</h2>
@@ -54,14 +66,20 @@
         <a class="botao_montar" href="acai-completo.html">Montar</a>
       </article>
     </section>
+
     <hr>
     <hr>
+
     <section class="tamanhos">
       <h2>Tamanhos e Preços</h2>
+
+      <!-- table organiza informações em linhas e colunas. -->
       <table>
+        <!-- caption fornece um título ou descrição para a tabela. -->
         <caption>Tamanhos disponíveis e seus preços</caption>
         <thead>
           <tr id="ca">
+            <!-- th identifica as células que funcionam como cabeçalhos. -->
             <th scope="col">Tamanho</th>
             <th scope="col">Descrição</th>
             <th scope="col">Preço</th>
@@ -86,7 +104,10 @@
         </tbody>
       </table>
     </section>
+
     <h2>Mais Vendidos</h2>
+
+    <!-- ol cria uma lista ordenada, numerada automaticamente. -->
     <ol class="liol">
       <li class="liol"><strong>Açaí Tradicional:</strong> Açaí, Creme de Ninho, Creme de Ovo Maltine, Leite em Pó,
         Flocos de Arroz, Granola, M&M, Canudinho e Cobertura de Chocolate.</li>
@@ -95,6 +116,7 @@
         Coberturas de Morango e Chocolate.</li>
     </ol>
   </main>
+
   <footer class="rodape">
     <div class="rodape_conteudo">
       <div class="rodape_logo">
@@ -123,7 +145,9 @@
       <a href="contato.html">Entre em contato</a>
     </div>
   </footer>
+
   <script src="js/index.js"></script>
 </body>
 
 </html>
+```

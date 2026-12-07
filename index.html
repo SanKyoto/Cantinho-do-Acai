@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -17,7 +18,12 @@
             alt="Logo do Cantinho do Açaí"></span>
         <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
       </a>
+
+      <!-- aria-controls indica qual elemento será controlado pelo botão.
+           aria-expanded informa se o menu está aberto ou fechado. -->
       <button id="botao_hamburguer" aria-controls="menu" aria-expanded="false" class="botao_hamburguer">☰ Menu</button>
+
+      <!-- O nav agrupa os links de navegação do site. -->
       <nav class="menu" id="menu" aria-label="Menu principal">
         <a href="index.html" aria-current="page">Início</a>
         <a href="sobre.html">Quem somos</a>
@@ -28,6 +34,8 @@
       <a class="botao_pequeno" id="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
     </div>
   </header>
+
+  <!-- O main reúne o conteúdo principal desta página. -->
   <main>
     <section class="main" id="inicio">
       <div class="fundo"></div>
@@ -36,10 +44,13 @@
           <span class="etiqueta">A açaiteria que dá sabor à sua vida</span>
           <h1>Seu dia fica<br>melhor com <span>açaí.</span></h1>
           <p>Uma explosão de sabor, cremosidade e combinações para deixar qualquer momento mais gostoso.</p>
+
+          <!-- Agrupa os botões que levam para outras páginas do site. -->
           <div class="main_botoes">
             <a class="botao" href="produtos.html">Monte seu açaí</a>
             <a class="botao2" href="sobre.html">Conheça nosso espaço</a>
           </div>
+
           <div class="destaques_do_main">
             <div>
               <strong>Sabor</strong>
@@ -51,6 +62,7 @@
             </div>
           </div>
         </div>
+
         <div class="imagem_de_acai">
           <img src="img/tigela_de_acai.jpg" alt="Tigela de açaí com frutas">
           <div class="selo">
@@ -60,6 +72,8 @@
         </div>
       </div>
     </section>
+
+    <!-- Seção que apresenta um pouco sobre o estabelecimento. -->
     <section class="sobre">
       <div class="sobre_conteudo">
         <div class="sobre_imagem">
@@ -75,6 +89,8 @@
         </div>
       </div>
     </section>
+
+    <!-- Seção de convite para o visitante entrar em contato. -->
     <section class="convite">
       <div class="convite_conteudo">
         <div class="convite_texto">
@@ -85,6 +101,7 @@
       </div>
     </section>
   </main>
+
   <footer class="rodape">
     <div class="rodape_conteudo">
       <div class="rodape_logo">
@@ -103,6 +120,9 @@
       <div>
         <h2 class="titulo_do_rodape">Acompanhe</h2>
         <p>Novidades, sabores e combinações especiais.</p>
+
+        <!-- target="_blank" abre o link em outra aba.
+             rel="noopener noreferrer" aumenta a segurança dessa abertura. -->
         <a class="instagram"
           href="https://www.instagram.com/irmaosdiasdeliveryoficial?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw=="
           target="_blank" rel="noopener noreferrer">Instagram do Cantinho do Açaí</a>
@@ -113,7 +133,10 @@
       <a href="contato.html">Entre em contato</a>
     </div>
   </footer>
+
+  <!-- Conecta o arquivo JavaScript responsável pelas funcionalidades da página. -->
   <script src="js/index.js"></script>
 </body>
 
 </html>
+```

@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -17,7 +18,11 @@
             alt="logo_cantinho_do_acai"></span>
         <span class="logo_texto">Cantinho do <strong>Açaí</strong></span>
       </a>
+
+      <!-- aria-controls indica qual elemento o botão controla.
+           aria-expanded informa se o menu está aberto ou fechado. -->
       <button id="botao_hamburguer" aria-controls="menu" aria-expanded="false" class="botao_hamburguer">☰ Menu</button>
+
       <nav class="menu" id="menu" aria-label="Menu principal">
         <a href="index.html">Início</a>
         <a href="sobre.html">Quem somos</a>
@@ -28,12 +33,14 @@
       <a class="botao_pequeno" id="botao_pequeno" href="produtos.html">Garanta o <span>seu</span></a>
     </div>
   </header>
+
   <section class="banner-contato">
     <div class="container-vitor">
       <h1>Vamos conversar?<br><span>Estamos aqui</span></h1>
       <p>Envie sua dúvida, sugestão ou conte como foi sua experiência no Cantinho do Açaí</p>
     </div>
   </section>
+
   <main class="pagina-contato">
     <div class="contato-layout">
       <section class="contato-info">
@@ -51,15 +58,24 @@
             <p>Serrinha dos Pintos - Rio Grande do Norte</p>
           </div>
         </div>
+
+        <!-- details e summary criam uma área expansível de perguntas frequentes. -->
         <details class="faq-contato">
           <summary>Dúvidas frequentes<span>+</span></summary>
           <p>Nosso atendimento está disponível para esclarecer dúvidas, receber sugestões e ouvir sua opinião.</p>
         </details>
       </section>
+
       <section class="contato-card">
         <h2>Envie sua mensagem</h2>
         <p class="contato-texto-card">Os campos marcados com * são obrigatórios.</p>
+
+        <!-- O form reúne os campos preenchidos pelo visitante.
+             method="post" indica o método de envio dos dados.
+             novalidate desativa a validação automática do navegador. -->
         <form class="form-contato" action="#" method="post" novalidate>
+
+          <!-- fieldset agrupa campos relacionados e legend identifica o grupo. -->
           <fieldset>
             <legend>Seus dados</legend>
             <div class="form-grid">
@@ -91,6 +107,7 @@
               </div>
             </div>
           </fieldset>
+
           <fieldset>
             <legend>Sua mensagem</legend>
             <div class="campo-mensagem-contato">
@@ -99,8 +116,12 @@
                 maxlength="500" required></textarea>
             </div>
           </fieldset>
+
           <fieldset class="preferencia">
             <legend>Como prefere receber o retorno?</legend>
+
+            <!-- Radio permite escolher uma opção dentro do mesmo grupo.
+                 O mesmo name="retorno" faz as opções serem relacionadas. -->
             <label for="retorno-email">
               <input type="radio" id="retorno-email" name="retorno" value="email">
               Por e-mail
@@ -109,12 +130,16 @@
               <input type="radio" id="retorno-telefone" name="retorno" value="telefone">
               Por telefone
             </label>
+
+            <!-- Checkbox permite marcar ou desmarcar uma opção independente. -->
             <label for="novidades">
               <input type="checkbox" id="novidades" name="novidades" value="sim">
               Aceito receber novidades e ofertas.
             </label>
           </fieldset>
+
           <div class="form-botoes">
+            <!-- submit envia o formulário; reset limpa os campos preenchidos. -->
             <button type="submit" class="btn-enviar">
               Enviar mensagem
             </button>
@@ -126,6 +151,7 @@
       </section>
     </div>
   </main>
+
   <footer class="rodape">
     <div class="rodape_conteudo">
       <div class="rodape_logo">
@@ -154,8 +180,12 @@
       <a href="contato.html">Entre em contato</a>
     </div>
   </footer>
+
+  <!-- Arquivos JavaScript: o primeiro controla funcionalidades gerais
+       e o segundo contém as funcionalidades específicas do contato. -->
   <script src="js/index.js"></script>
   <script src="js/contato.js"></script>
 </body>
 
 </html>
+```
